@@ -11335,6 +11335,26 @@
     "receiver": "bitwise_2.poolv1.near",
     "signer": "c297f8e647e9952e26c2a4ebd771c4284137248a7046f87b974674fc4db6d3e2",
     "ts": 1793298722736449363
+   },
+   {
+    "actions": [
+     {
+      "kind": "FunctionCall",
+      "method": "unstake_all",
+      "near": 0.0
+     }
+    ],
+    "hash": "8FD5hg3N7RDtfJfXhYMM3TecN5A9c6FHsxWnXkzwCyMp",
+    "height": 226989194,
+    "logs": [
+     "@c297f8e647e9952e26c2a4ebd771c4284137248a7046f87b974674fc4db6d3e2 unstaking 10344166828559632101204929523. Spent 10216669599237171261882088036 staking shares. Total 10344166828559632101204929524 unstaked balance and 0 staking shares",
+     "Contract total staked balance is 19967336510311109289671001791247. Total number of shares 19721228716014411329410632288556"
+    ],
+    "ok": true,
+    "receipt_transfers": [],
+    "receiver": "bitwise_2.poolv1.near",
+    "signer": "c297f8e647e9952e26c2a4ebd771c4284137248a7046f87b974674fc4db6d3e2",
+    "ts": 1796086322686084309
    }
   ],
   "c3af4956181a95b8f24f78f4454aa0d2f840da5213b0bf0cc3450f57ea9f9f30": [
@@ -12212,6 +12232,28 @@
     "receiver": "bitwise_2.poolv1.near",
     "signer": "e868667c07d16a3323b06742c9ee45cfe0c2f837a27ec5571237294af11839ba",
     "ts": 1795032122545329325
+   },
+   {
+    "actions": [
+     {
+      "kind": "FunctionCall",
+      "method": "unstake_all",
+      "near": 0.0
+     }
+    ],
+    "hash": "EPmzBCdmgMDRk8J74qE7wMVHq2FCAbFRdWYwnWaQhqxp",
+    "height": 226988651,
+    "logs": [
+     "Epoch 5027: Contract received total rewards of 765447962255836278803575825 tokens. New total staked balance is 19980460277598192972760493350202. Total number of shares 19734190726052689222691717184901",
+     "Total rewards fee is 22680402555532396672043103 stake shares.",
+     "@e868667c07d16a3323b06742c9ee45cfe0c2f837a27ec5571237294af11839ba unstaking 2779600458524050988286629434. Spent 2745340439040722019202808309 staking shares. Total 2779600458524050988286629435 unstaked balance and 0 staking shares",
+     "Contract total staked balance is 19977680677139668921772206720769. Total number of shares 19731445385613648500672514376592"
+    ],
+    "ok": true,
+    "receipt_transfers": [],
+    "receiver": "bitwise_2.poolv1.near",
+    "signer": "e868667c07d16a3323b06742c9ee45cfe0c2f837a27ec5571237294af11839ba",
+    "ts": 1796086022253196507
    }
   ],
   "e95ab4e7eb61efd0432d7a9a303162afad8f7cfd5bae2a6d79371a9639f846ec": [
@@ -15344,7 +15386,8 @@
    220837912
   ],
   "c297f8e647e9952e26c2a4ebd771c4284137248a7046f87b974674fc4db6d3e2": [
-   222160899
+   222160899,
+   226989194
   ],
   "c35a388c0761a7fd9eb205886cef0f82077c872741b5fc77fc6fea7e6ea79aac": [
    223253336
@@ -15398,7 +15441,8 @@
    222161408,
    224862118,
    224999896,
-   225156296
+   225156296,
+   226988651
   ],
   "e95ab4e7eb61efd0432d7a9a303162afad8f7cfd5bae2a6d79371a9639f846ec": [
    217984778
@@ -15747,7 +15791,11 @@
    226688618,
    226737184,
    226779950,
-   226823549
+   226823549,
+   226909914,
+   226952978,
+   227039512,
+   227082365
   ],
   "patoutou.near": [
    223674407,
@@ -16378,7 +16426,17 @@
    226806458,
    226806672,
    226806885,
-   226807098
+   226807098,
+   226956583,
+   226956778,
+   226956973,
+   226957178,
+   226957395,
+   226957594,
+   226957798,
+   226958013,
+   226958227,
+   226958436
   ]
  },
  "sources": {
