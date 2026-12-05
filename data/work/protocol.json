@@ -550,5 +550,29 @@
    40
   ],
   "protocol_version": 88
+ },
+ "2026-12-03": {
+  "max_inflation_pct": 2.5,
+  "max_inflation_rate": [
+   1,
+   40
+  ],
+  "protocol_version": 88
+ },
+ "2026-12-04": {
+  "max_inflation_pct": 2.5,
+  "max_inflation_rate": [
+   1,
+   40
+  ],
+  "protocol_version": 88
+ },
+ "2026-12-05": {
+  "max_inflation_pct": 2.5,
+  "max_inflation_rate": [
+   1,
+   40
+  ],
+  "protocol_version": 88
  }
 }

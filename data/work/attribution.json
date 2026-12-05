@@ -49,6 +49,22 @@
    "stake_tx": "sngWPhoEfH9N63NqLL7rTd6b8nppPwYBqfAH9Q1Wh7M"
   },
   {
+   "account": "0f0d1bdd296ebc066d8fb84e23b1b2687385d1ccf6f28c861a09164f0a7f92c9",
+   "amount_gap_near": 0.049999999999272404,
+   "confidence": "high",
+   "confidence_reason": "staked 29,999.95 NEAR 0.4 h after receiving 30,000.00 NEAR from the hub (difference 0.05 NEAR)",
+   "delay_hours": 0.38328053855194444,
+   "first_height": 227422056,
+   "funding_height": 227422056,
+   "funding_near": 30000.0,
+   "funding_tx": "FoDhSDi2nESRSsDKqSbF1atbkWbm386kRbq1udA3mr3L",
+   "pool": "bitwise_2.poolv1.near",
+   "rule": "A",
+   "stake_height": 227424461,
+   "stake_near": 29999.95,
+   "stake_tx": "61peHLYEDEYKbuaXtgw7BgcrManC3BDVQruX4gYE2mtq"
+  },
+  {
    "account": "0fbe14e2efc88befe1e086593ebc2a9ab1d98ec6f6718f23424d0c2e259d4f6a",
    "amount_gap_near": 0.049999999999272404,
    "confidence": "high",
@@ -127,6 +143,22 @@
    "stake_height": 218249592,
    "stake_near": 260944.59479555,
    "stake_tx": "BHPvqjW8UFeC4t1tDbU1WsNtc8jU6JAUC56YrDrJhkHT"
+  },
+  {
+   "account": "21388e7d6ca13daa09f351b4124aa03be99177eb429c3ee049fb313052b96014",
+   "amount_gap_near": 0.04999999998835847,
+   "confidence": "high",
+   "confidence_reason": "staked 523,845.98 NEAR 2.0 h after receiving 523,846.03 NEAR from the hub (difference 0.05 NEAR)",
+   "delay_hours": 2.0334147193813887,
+   "first_height": 227411775,
+   "funding_height": 227411775,
+   "funding_near": 523846.0336391,
+   "funding_tx": "DfHSjFKTFkbHNzz1SkrEF33GWJh6hPjXcXdMa8cdPaSZ",
+   "pool": "bitwise_2.poolv1.near",
+   "rule": "A",
+   "stake_height": 227424359,
+   "stake_near": 523845.9836391,
+   "stake_tx": "FBXieemBVTr3QTrypzPFumeTKkkMCJfciigHTPgttzAV"
   },
   {
    "account": "22271cd14a643969f647e2209eb37e9a16aca80853a34d301b3437fbaa0cf716",
@@ -465,6 +497,22 @@
    "stake_tx": "3R6yYDEfibrj2ec83Ew9NZw5eTsAezax9LRGCYw7M91T"
   },
   {
+   "account": "6c59ecf9d6af8a170b9660cede929ce5842e293ca5c993792806185cc1ec6a08",
+   "amount_gap_near": 0.04999999993015081,
+   "confidence": "high",
+   "confidence_reason": "staked 785,769.00 NEAR 1.4 h after receiving 785,769.05 NEAR from the hub (difference 0.05 NEAR)",
+   "delay_hours": 1.4167580603408334,
+   "first_height": 227415862,
+   "funding_height": 227415862,
+   "funding_near": 785769.05045865,
+   "funding_tx": "YmhVJAhKsJ2rQybiD5jRpiv1PmiJyeWsWPfSPLKGxXU",
+   "pool": "bitwise_2.poolv1.near",
+   "rule": "A",
+   "stake_height": 227424675,
+   "stake_near": 785769.00045865,
+   "stake_tx": "49i5jixWcFsdSoEjPqGshmL9pzAfWRGewbAiwg5P8Do6"
+  },
+  {
    "account": "6f5c3a9bef60f71fedaeb1a0c33804082639b34103ab4c3cd60e466c160e926b",
    "amount_gap_near": 0.05000000004656613,
    "confidence": "high",
@@ -721,6 +769,22 @@
    "stake_tx": "EiQKRHdSwdo2TzaQuJo9GLp6jLEGG28evTeQr5oYLPyZ"
   },
   {
+   "account": "8a70f4632f877c6e6b6872cb297878f3592c34d8f9e9e8f845f01220a8d227b2",
+   "amount_gap_near": 0.04999999993015081,
+   "confidence": "high",
+   "confidence_reason": "staked 785,769.00 NEAR 1.7 h after receiving 785,769.05 NEAR from the hub (difference 0.05 NEAR)",
+   "delay_hours": 1.6672012654238888,
+   "first_height": 227414825,
+   "funding_height": 227414825,
+   "funding_near": 785769.05045865,
+   "funding_tx": "Hwj7x22x9qeXuAni5zm5hD3WZR7yaE8HGm6Pnk96Mn35",
+   "pool": "bitwise_2.poolv1.near",
+   "rule": "A",
+   "stake_height": 227425203,
+   "stake_near": 785769.00045865,
+   "stake_tx": "9VqkyQs34DnDAfm9WkbH1CGReovK3k4dVv5j3dbUpJxe"
+  },
+  {
    "account": "8a9d3ceb13def4d60ba8377145f598323c95ae167e19162b382e7dc21ca95bbf",
    "amount_gap_near": 0.0500000000001819,
    "confidence": "high",
@@ -817,6 +881,22 @@
    "stake_tx": "795bte67CTix1Z9EVrCkqeC6iUpKwxSctV8AEqWUmRjX"
   },
   {
+   "account": "961828f1bebb45ecb1cac26e69ccfeb36cfe611dce893a906d167d287d1aec2a",
+   "amount_gap_near": 0.0500000000174623,
+   "confidence": "high",
+   "confidence_reason": "staked 157,153.76 NEAR 2.6 h after receiving 157,153.81 NEAR from the hub (difference 0.05 NEAR)",
+   "delay_hours": 2.5831417992088888,
+   "first_height": 227409307,
+   "funding_height": 227409307,
+   "funding_near": 157153.81009173,
+   "funding_tx": "EkCCTFQxoFkcCzBuLs9Ljn2HHnEqiPC5mPd9K1FmThUm",
+   "pool": "bitwise_2.poolv1.near",
+   "rule": "A",
+   "stake_height": 227425202,
+   "stake_near": 157153.76009173,
+   "stake_tx": "7mBjCEhbVoBXpyA2MJJhpCEmZqm2ovujSVj61X8heWRQ"
+  },
+  {
    "account": "9c468a7f2555c517179444334821a3309229d682e6a89e735e72f4ac2f36d52a",
    "amount_gap_near": 0.05000000000291038,
    "confidence": "high",
@@ -849,6 +929,38 @@
    "stake_tx": "6tUMU4R4yUfVhGBN45spPx3JLfzerycVJtxy86izZQWL"
   },
   {
+   "account": "a1d4a7eb0422103651aba911a30cfb26543341398b8647f9f6fbd0b60dc72513",
+   "amount_gap_near": 0.04999999993015081,
+   "confidence": "high",
+   "confidence_reason": "staked 785,769.00 NEAR 1.1 h after receiving 785,769.05 NEAR from the hub (difference 0.05 NEAR)",
+   "delay_hours": 1.0996453330486111,
+   "first_height": 227417911,
+   "funding_height": 227417911,
+   "funding_near": 785769.05045865,
+   "funding_tx": "ndXP4g73tnaAsQhsA6G2S7jw3YmetKqmCxaY4hAQfjN",
+   "pool": "bitwise_2.poolv1.near",
+   "rule": "A",
+   "stake_height": 227424777,
+   "stake_near": 785769.00045865,
+   "stake_tx": "GJVNqLbgDsvZGmeEz6gYBLWZdrV5jVXYmpx55NAdpsLk"
+  },
+  {
+   "account": "a9b23787bec183c2dc4f18c734f8249bdb0cb72898033a592d6355df059b1220",
+   "amount_gap_near": 0.04999999998835847,
+   "confidence": "high",
+   "confidence_reason": "staked 523,845.98 NEAR 1.9 h after receiving 523,846.03 NEAR from the hub (difference 0.05 NEAR)",
+   "delay_hours": 1.9170740393147223,
+   "first_height": 227412792,
+   "funding_height": 227412792,
+   "funding_near": 523846.0336391,
+   "funding_tx": "3Li2qQXDt8BHU6QTjZdNtzo8CyBMnPhUHCHm2S9fSNmr",
+   "pool": "bitwise_2.poolv1.near",
+   "rule": "A",
+   "stake_height": 227424674,
+   "stake_near": 523845.9836391,
+   "stake_tx": "5asKC2T9phBmDBmSLcDmJpqQsCQjxYXzcS5TvMwwvqWq"
+  },
+  {
    "account": "aa648a5cef0c8bcac7b1ae889bf381eb1df0e99131e97cf6125abb4457f3a13e",
    "amount_gap_near": 0.05000000000291038,
    "confidence": "high",
@@ -879,6 +991,38 @@
    "stake_height": 217984270,
    "stake_near": 52190.94478079,
    "stake_tx": "3tLAwkYLDecZBMNTm9qVz2ymonsVYjDuu6ZwFtMPXTT5"
+  },
+  {
+   "account": "b8170d891ec1a39b95fbfef185fb593c26d7debab12338a8a5e4a7e740f7868b",
+   "amount_gap_near": 0.04999999998835847,
+   "confidence": "high",
+   "confidence_reason": "staked 523,845.98 NEAR 1.8 h after receiving 523,846.03 NEAR from the hub (difference 0.05 NEAR)",
+   "delay_hours": 1.8172382885155556,
+   "first_height": 227413396,
+   "funding_height": 227413396,
+   "funding_near": 523846.0336391,
+   "funding_tx": "2D1xTKaadtQcu2gvJ6Rntf2gxuRKrwoQ6pKP133KDrL8",
+   "pool": "bitwise_2.poolv1.near",
+   "rule": "A",
+   "stake_height": 227424675,
+   "stake_near": 523845.9836391,
+   "stake_tx": "64sUQJD5MxEb5jkBQzn5homtpoAttDgh5cZXTZSB13Wy"
+  },
+  {
+   "account": "b9264e0866a4a86ac075c62d47f75f63812f51c6322f30e785de9801b67e96ed",
+   "amount_gap_near": 0.0500000000174623,
+   "confidence": "high",
+   "confidence_reason": "staked 157,153.76 NEAR 2.3 h after receiving 157,153.81 NEAR from the hub (difference 0.05 NEAR)",
+   "delay_hours": 2.3337907218627776,
+   "first_height": 227410782,
+   "funding_height": 227410782,
+   "funding_near": 157153.81009173,
+   "funding_tx": "751vMSsn7erJriArRtSU5uiCdRDxSP3nTFFYCecrFmcm",
+   "pool": "bitwise_2.poolv1.near",
+   "rule": "A",
+   "stake_height": 227425202,
+   "stake_near": 157153.76009173,
+   "stake_tx": "8hwVtPdPg5EhnHvaebB7r9harYfSUQEFLypf7cVooR3c"
   },
   {
    "account": "bc97c260d5a5e4b114e12765c222a71b1feac353ea99b7002cfde4109dadb5cc",
@@ -993,6 +1137,22 @@
    "stake_tx": "C4osJ9sJdvm2vzaLtRj1NaJ343rrAqW6F8x31daCDE5B"
   },
   {
+   "account": "d0d42c68b551b23062c0e03a4868c67f1513350f5f306db6a875326e9792a7f4",
+   "amount_gap_near": 0.04999999993015081,
+   "confidence": "high",
+   "confidence_reason": "staked 785,769.00 NEAR 1.3 h after receiving 785,769.05 NEAR from the hub (difference 0.05 NEAR)",
+   "delay_hours": 1.3338257662725,
+   "first_height": 227416882,
+   "funding_height": 227416882,
+   "funding_near": 785769.05045865,
+   "funding_tx": "EtHxuzJ5Ps7tyx9ZREmJiPqEimXy18JRvXeKu8CqJkE7",
+   "pool": "bitwise_2.poolv1.near",
+   "rule": "A",
+   "stake_height": 227425204,
+   "stake_near": 785769.00045865,
+   "stake_tx": "A8F4qAgMYUu6wvLz3eFzXZKwSZJUVxquW7KjXFQKQTKh"
+  },
+  {
    "account": "d0f46f15684105dcb9e929b977e343688dc4f96c43f50b4f4602bbc2bfa8a74a",
    "amount_gap_near": 0.05000000004656613,
    "confidence": "high",
@@ -1039,6 +1199,38 @@
    "stake_height": 219117723,
    "stake_near": 208820.58570841045,
    "stake_tx": "HXqS7Dfm6QAqoYM7tAc3hLFiM3NhUhqURYcUW6noVaUB"
+  },
+  {
+   "account": "da83485c6f591b7b61f78e6aa488913df3468d82b046b48eaaba81e67951d816",
+   "amount_gap_near": 0.0500000000174623,
+   "confidence": "high",
+   "confidence_reason": "staked 157,153.76 NEAR 2.7 h after receiving 157,153.81 NEAR from the hub (difference 0.05 NEAR)",
+   "delay_hours": 2.6994042679880557,
+   "first_height": 227408299,
+   "funding_height": 227408299,
+   "funding_near": 157153.81009173,
+   "funding_tx": "9WPotbTEGCTrR4KdQyD8EAwCmoGfyBPPBkgtEg6hqqJH",
+   "pool": "bitwise_2.poolv1.near",
+   "rule": "A",
+   "stake_height": 227424883,
+   "stake_near": 157153.76009173,
+   "stake_tx": "DUphWsFzwWQ6Jm1AKmQivZFwrj4X3UmsCzx8EYPbiZyT"
+  },
+  {
+   "account": "dc71124e67f7beed5efb78fdcece28e62821aa44f5e0ae55c02012393c1b8524",
+   "amount_gap_near": 0.049999999999272404,
+   "confidence": "high",
+   "confidence_reason": "staked 22,372.95 NEAR 0.6 h after receiving 22,373.00 NEAR from the hub (difference 0.05 NEAR)",
+   "delay_hours": 0.5840616913802777,
+   "first_height": 227421009,
+   "funding_height": 227421009,
+   "funding_near": 22373.0,
+   "funding_tx": "AFwvRUpwbHHZKEgHPKBQqQcwn7v2g5o9Psfd6Afthj9T",
+   "pool": "bitwise_2.poolv1.near",
+   "rule": "A",
+   "stake_height": 227424678,
+   "stake_near": 22372.95,
+   "stake_tx": "D9DR3gnzWhB2FK8H8fA9pL8StnSfyveX6k9vyb1Y3f2S"
   },
   {
    "account": "de4cd583a7fb40c3f9bb840326aafc4e1bd367382777352e0329cb6f7a9771bb",
@@ -1201,6 +1393,22 @@
    "stake_tx": "9f4LXojts3SSAGz5XfZSxdcz7zb6EPZzi2cSDu7L8EmS"
   },
   {
+   "account": "f84f6f0dadd13d5f6ca2abccec27e620748cf296cae32c0ca177b14a50c2c505",
+   "amount_gap_near": 0.04999999998835847,
+   "confidence": "high",
+   "confidence_reason": "staked 209,538.36 NEAR 2.8 h after receiving 209,538.41 NEAR from the hub (difference 0.05 NEAR)",
+   "delay_hours": 2.8003344927430556,
+   "first_height": 227407510,
+   "funding_height": 227407510,
+   "funding_near": 209538.41345564,
+   "funding_tx": "6W4rZkm3ACxd3Frys7EcCnMwLrs6eufbELW6naQMQzMr",
+   "pool": "bitwise_2.poolv1.near",
+   "rule": "A",
+   "stake_height": 227424674,
+   "stake_near": 209538.36345564,
+   "stake_tx": "9tAxxAwkZdW4TAoPgygAzRx41Fg3Ues78m3sWYbN5wJc"
+  },
+  {
    "account": "f9c16b87f417d159eac4069c8f767dc3c4771e5e87eaea7140ef5d0496bf75c7",
    "amount_gap_near": 0.05000000004656613,
    "confidence": "high",
@@ -1247,6 +1455,22 @@
    "stake_height": 218673305,
    "stake_near": 260942.30312228046,
    "stake_tx": "AaqBm4RcYwYZfnUC1QfjiWEnz7daMrUStWe1P5onfzKN"
+  },
+  {
+   "account": "fd06d9c6c1dacfa2f079f704b015a01cd96945408765ad8c5c2b216bf10f5493",
+   "amount_gap_near": 0.04999999993015081,
+   "confidence": "high",
+   "confidence_reason": "staked 785,769.00 NEAR 1.8 h after receiving 785,769.05 NEAR from the hub (difference 0.05 NEAR)",
+   "delay_hours": 1.8170859214255555,
+   "first_height": 227413906,
+   "funding_height": 227413906,
+   "funding_near": 785769.05045865,
+   "funding_tx": "GnGAqHuzMLi66yD5NeKkDanrzUvKhxC3oWQ9Uq7KuoWu",
+   "pool": "bitwise_2.poolv1.near",
+   "rule": "A",
+   "stake_height": 227425203,
+   "stake_near": 785769.00045865,
+   "stake_tx": "CNffdaumLcTgeeRFYNBTVU64dPPuK6Nerxydw6HBHkvf"
   }
  ],
  "fee_payer": "3fb56deeaa026afe28210136c1198d05a16b00e5eae9648e151b6fe0e3846721",
@@ -1495,6 +1719,51 @@
     "receiver": "bitwise_2.poolv1.near",
     "signer": "0afacba385227af2cc8a39e7ec020d2bb7eca2fbd243ad8609978c68bad79ecd",
     "ts": 1790812382296803717
+   }
+  ],
+  "0f0d1bdd296ebc066d8fb84e23b1b2687385d1ccf6f28c861a09164f0a7f92c9": [
+   {
+    "actions": [
+     {
+      "kind": "Transfer",
+      "near": 30000.0
+     }
+    ],
+    "hash": "FoDhSDi2nESRSsDKqSbF1atbkWbm386kRbq1udA3mr3L",
+    "height": 227422056,
+    "logs": [],
+    "ok": true,
+    "receipt_transfers": [
+     {
+      "from": "23ced4300a4bf282bf94a4fcd2b0af32ad291ef531f544f6d7d283e8ff1e684a",
+      "near": 30000.0,
+      "to": "0f0d1bdd296ebc066d8fb84e23b1b2687385d1ccf6f28c861a09164f0a7f92c9"
+     }
+    ],
+    "receiver": "0f0d1bdd296ebc066d8fb84e23b1b2687385d1ccf6f28c861a09164f0a7f92c9",
+    "signer": "23ced4300a4bf282bf94a4fcd2b0af32ad291ef531f544f6d7d283e8ff1e684a",
+    "ts": 1796335322699246173
+   },
+   {
+    "actions": [
+     {
+      "kind": "FunctionCall",
+      "method": "deposit_and_stake",
+      "near": 29999.95
+     }
+    ],
+    "hash": "61peHLYEDEYKbuaXtgw7BgcrManC3BDVQruX4gYE2mtq",
+    "height": 227424461,
+    "logs": [
+     "@0f0d1bdd296ebc066d8fb84e23b1b2687385d1ccf6f28c861a09164f0a7f92c9 deposited 29999950000000000000000000000. New unstaked balance is 29999950000000000000000000000",
+     "@0f0d1bdd296ebc066d8fb84e23b1b2687385d1ccf6f28c861a09164f0a7f92c9 staking 29999949999999999999999999999. Received 29619031070057965844252321492 new staking shares. Total 1 unstaked balance and 29619031070057965844252321492 staking shares",
+     "Contract total staked balance is 20531148168821409563121206140559. Total number of shares 20270457634638892413765935219390"
+    ],
+    "ok": true,
+    "receipt_transfers": [],
+    "receiver": "bitwise_2.poolv1.near",
+    "signer": "0f0d1bdd296ebc066d8fb84e23b1b2687385d1ccf6f28c861a09164f0a7f92c9",
+    "ts": 1796336702509184960
    }
   ],
   "0fbe14e2efc88befe1e086593ebc2a9ab1d98ec6f6718f23424d0c2e259d4f6a": [
@@ -1920,6 +2189,53 @@
     "receiver": "bitwise_2.poolv1.near",
     "signer": "1ae051814cb385f11242b19a29a40c9a7b33ea769589f8d37d551d7a66eb39fb",
     "ts": 1790971621973109837
+   }
+  ],
+  "21388e7d6ca13daa09f351b4124aa03be99177eb429c3ee049fb313052b96014": [
+   {
+    "actions": [
+     {
+      "kind": "Transfer",
+      "near": 523846.0336391
+     }
+    ],
+    "hash": "DfHSjFKTFkbHNzz1SkrEF33GWJh6hPjXcXdMa8cdPaSZ",
+    "height": 227411775,
+    "logs": [],
+    "ok": true,
+    "receipt_transfers": [
+     {
+      "from": "23ced4300a4bf282bf94a4fcd2b0af32ad291ef531f544f6d7d283e8ff1e684a",
+      "near": 523846.0336391,
+      "to": "21388e7d6ca13daa09f351b4124aa03be99177eb429c3ee049fb313052b96014"
+     }
+    ],
+    "receiver": "21388e7d6ca13daa09f351b4124aa03be99177eb429c3ee049fb313052b96014",
+    "signer": "23ced4300a4bf282bf94a4fcd2b0af32ad291ef531f544f6d7d283e8ff1e684a",
+    "ts": 1796329322109260069
+   },
+   {
+    "actions": [
+     {
+      "kind": "FunctionCall",
+      "method": "deposit_and_stake",
+      "near": 523845.9836391
+     }
+    ],
+    "hash": "FBXieemBVTr3QTrypzPFumeTKkkMCJfciigHTPgttzAV",
+    "height": 227424359,
+    "logs": [
+     "Epoch 5037: Contract received total rewards of 803714134964045738564696365 tokens. New total staked balance is 19977302235182309563121206140559. Total number of shares 19723644059400208175493334576547",
+     "Total rewards fee is 23805273610400849366568497 stake shares.",
+     "@21388e7d6ca13daa09f351b4124aa03be99177eb429c3ee049fb313052b96014 deposited 523845983639100000000000000000. New unstaked balance is 523845983639100000000000000000",
+     "@21388e7d6ca13daa09f351b4124aa03be99177eb429c3ee049fb313052b96014 staking 523845983639099999999999999999. Received 517194544168626272428348321351 new staking shares. Total 1 unstaked balance and 517194544168626272428348321351 staking shares",
+     "Contract total staked balance is 20501148218821409563121206140559. Total number of shares 20240838603568834447921682897898"
+    ],
+    "ok": true,
+    "receipt_transfers": [],
+    "receiver": "bitwise_2.poolv1.near",
+    "signer": "21388e7d6ca13daa09f351b4124aa03be99177eb429c3ee049fb313052b96014",
+    "ts": 1796336642402249842
    }
   ],
   "22271cd14a643969f647e2209eb37e9a16aca80853a34d301b3437fbaa0cf716": [
@@ -8371,6 +8687,754 @@
     "receiver": "f166c0a5a5119414f18392cb20648ebe4bc6bcbbe18607047b79d928481ac779",
     "signer": "23ced4300a4bf282bf94a4fcd2b0af32ad291ef531f544f6d7d283e8ff1e684a",
     "ts": 1796248022625710768
+   },
+   {
+    "actions": [
+     {
+      "kind": "Transfer",
+      "near": 210000.0
+     }
+    ],
+    "hash": "B3a5W6Hhecqf5E2BwBspa7QNiDLFAAz1QfB7KpwGFXoF",
+    "height": 227348154,
+    "logs": [],
+    "ok": true,
+    "receipt_transfers": [
+     {
+      "from": "25ab96ddd0d9a8e0ab48b45c2ef7473a83c4ff7e49239b46613b3d688e024731",
+      "near": 210000.0,
+      "to": "23ced4300a4bf282bf94a4fcd2b0af32ad291ef531f544f6d7d283e8ff1e684a"
+     }
+    ],
+    "receiver": "23ced4300a4bf282bf94a4fcd2b0af32ad291ef531f544f6d7d283e8ff1e684a",
+    "signer": "25ab96ddd0d9a8e0ab48b45c2ef7473a83c4ff7e49239b46613b3d688e024731",
+    "ts": 1796291468483433564
+   },
+   {
+    "actions": [
+     {
+      "kind": "Transfer",
+      "near": 7280998.28103913
+     }
+    ],
+    "hash": "giSajeeQLrCDD8wRbvqX41r2jTYo5SfAMQWScMdVPeY",
+    "height": 227400994,
+    "logs": [],
+    "ok": true,
+    "receipt_transfers": [
+     {
+      "from": "af09768659017107aad46477428f1ca3c267ff8b95d96bb1ab8a272f8df7c8f6",
+      "near": 7280998.28103913,
+      "to": "23ced4300a4bf282bf94a4fcd2b0af32ad291ef531f544f6d7d283e8ff1e684a"
+     }
+    ],
+    "receiver": "23ced4300a4bf282bf94a4fcd2b0af32ad291ef531f544f6d7d283e8ff1e684a",
+    "signer": "af09768659017107aad46477428f1ca3c267ff8b95d96bb1ab8a272f8df7c8f6",
+    "ts": 1796322812520954811
+   },
+   {
+    "actions": [
+     {
+      "kind": "Transfer",
+      "near": 0.042499999999999996
+     }
+    ],
+    "hash": "HTL3iZz7vueneS8JgcnLeL3cFf6rZsC3g8td25xdq43Y",
+    "height": 227407400,
+    "logs": [],
+    "ok": true,
+    "receipt_transfers": [
+     {
+      "from": "3fb56deeaa026afe28210136c1198d05a16b00e5eae9648e151b6fe0e3846721",
+      "near": 0.042499999999999996,
+      "to": "23ced4300a4bf282bf94a4fcd2b0af32ad291ef531f544f6d7d283e8ff1e684a"
+     }
+    ],
+    "receiver": "23ced4300a4bf282bf94a4fcd2b0af32ad291ef531f544f6d7d283e8ff1e684a",
+    "signer": "3fb56deeaa026afe28210136c1198d05a16b00e5eae9648e151b6fe0e3846721",
+    "ts": 1796326674224951365
+   },
+   {
+    "actions": [
+     {
+      "kind": "Transfer",
+      "near": 209538.41345564
+     }
+    ],
+    "hash": "6W4rZkm3ACxd3Frys7EcCnMwLrs6eufbELW6naQMQzMr",
+    "height": 227407510,
+    "logs": [],
+    "ok": true,
+    "receipt_transfers": [
+     {
+      "from": "23ced4300a4bf282bf94a4fcd2b0af32ad291ef531f544f6d7d283e8ff1e684a",
+      "near": 209538.41345564,
+      "to": "f84f6f0dadd13d5f6ca2abccec27e620748cf296cae32c0ca177b14a50c2c505"
+     }
+    ],
+    "receiver": "f84f6f0dadd13d5f6ca2abccec27e620748cf296cae32c0ca177b14a50c2c505",
+    "signer": "23ced4300a4bf282bf94a4fcd2b0af32ad291ef531f544f6d7d283e8ff1e684a",
+    "ts": 1796326742386528765
+   },
+   {
+    "actions": [
+     {
+      "kind": "Transfer",
+      "near": 0.042499999999999996
+     }
+    ],
+    "hash": "2sZLZp84tBhGfY3qXsStAFrFydoQ28in7qhwQe7XNZrd",
+    "height": 227407737,
+    "logs": [],
+    "ok": true,
+    "receipt_transfers": [
+     {
+      "from": "3fb56deeaa026afe28210136c1198d05a16b00e5eae9648e151b6fe0e3846721",
+      "near": 0.042499999999999996,
+      "to": "23ced4300a4bf282bf94a4fcd2b0af32ad291ef531f544f6d7d283e8ff1e684a"
+     }
+    ],
+    "receiver": "23ced4300a4bf282bf94a4fcd2b0af32ad291ef531f544f6d7d283e8ff1e684a",
+    "signer": "3fb56deeaa026afe28210136c1198d05a16b00e5eae9648e151b6fe0e3846721",
+    "ts": 1796326883214802767
+   },
+   {
+    "actions": [
+     {
+      "kind": "Transfer",
+      "near": 157153.81009173
+     }
+    ],
+    "hash": "9WPotbTEGCTrR4KdQyD8EAwCmoGfyBPPBkgtEg6hqqJH",
+    "height": 227408299,
+    "logs": [],
+    "ok": true,
+    "receipt_transfers": [
+     {
+      "from": "23ced4300a4bf282bf94a4fcd2b0af32ad291ef531f544f6d7d283e8ff1e684a",
+      "near": 157153.81009173,
+      "to": "da83485c6f591b7b61f78e6aa488913df3468d82b046b48eaaba81e67951d816"
+     }
+    ],
+    "receiver": "da83485c6f591b7b61f78e6aa488913df3468d82b046b48eaaba81e67951d816",
+    "signer": "23ced4300a4bf282bf94a4fcd2b0af32ad291ef531f544f6d7d283e8ff1e684a",
+    "ts": 1796327224436777200
+   },
+   {
+    "actions": [
+     {
+      "kind": "Transfer",
+      "near": 0.042499999999999996
+     }
+    ],
+    "hash": "EorTjJhraEUuZFDmgA2HEoZQGgfjMDRx53mpiNizgjPa",
+    "height": 227408539,
+    "logs": [],
+    "ok": true,
+    "receipt_transfers": [
+     {
+      "from": "3fb56deeaa026afe28210136c1198d05a16b00e5eae9648e151b6fe0e3846721",
+      "near": 0.042499999999999996,
+      "to": "23ced4300a4bf282bf94a4fcd2b0af32ad291ef531f544f6d7d283e8ff1e684a"
+     }
+    ],
+    "receiver": "23ced4300a4bf282bf94a4fcd2b0af32ad291ef531f544f6d7d283e8ff1e684a",
+    "signer": "3fb56deeaa026afe28210136c1198d05a16b00e5eae9648e151b6fe0e3846721",
+    "ts": 1796327368277858146
+   },
+   {
+    "actions": [
+     {
+      "kind": "Transfer",
+      "near": 157153.81009173
+     }
+    ],
+    "hash": "EkCCTFQxoFkcCzBuLs9Ljn2HHnEqiPC5mPd9K1FmThUm",
+    "height": 227409307,
+    "logs": [],
+    "ok": true,
+    "receipt_transfers": [
+     {
+      "from": "23ced4300a4bf282bf94a4fcd2b0af32ad291ef531f544f6d7d283e8ff1e684a",
+      "near": 157153.81009173,
+      "to": "961828f1bebb45ecb1cac26e69ccfeb36cfe611dce893a906d167d287d1aec2a"
+     }
+    ],
+    "receiver": "961828f1bebb45ecb1cac26e69ccfeb36cfe611dce893a906d167d287d1aec2a",
+    "signer": "23ced4300a4bf282bf94a4fcd2b0af32ad291ef531f544f6d7d283e8ff1e684a",
+    "ts": 1796327824251333750
+   },
+   {
+    "actions": [
+     {
+      "kind": "Transfer",
+      "near": 0.042499999999999996
+     }
+    ],
+    "hash": "AEkj7yA5bwrpe3bpHYSWtTbesYCySuVE9kWkDyRmRnS5",
+    "height": 227410037,
+    "logs": [],
+    "ok": true,
+    "receipt_transfers": [
+     {
+      "from": "3fb56deeaa026afe28210136c1198d05a16b00e5eae9648e151b6fe0e3846721",
+      "near": 0.042499999999999996,
+      "to": "23ced4300a4bf282bf94a4fcd2b0af32ad291ef531f544f6d7d283e8ff1e684a"
+     }
+    ],
+    "receiver": "23ced4300a4bf282bf94a4fcd2b0af32ad291ef531f544f6d7d283e8ff1e684a",
+    "signer": "3fb56deeaa026afe28210136c1198d05a16b00e5eae9648e151b6fe0e3846721",
+    "ts": 1796328267874740141
+   },
+   {
+    "actions": [
+     {
+      "kind": "Transfer",
+      "near": 157153.81009173
+     }
+    ],
+    "hash": "751vMSsn7erJriArRtSU5uiCdRDxSP3nTFFYCecrFmcm",
+    "height": 227410782,
+    "logs": [],
+    "ok": true,
+    "receipt_transfers": [
+     {
+      "from": "23ced4300a4bf282bf94a4fcd2b0af32ad291ef531f544f6d7d283e8ff1e684a",
+      "near": 157153.81009173,
+      "to": "b9264e0866a4a86ac075c62d47f75f63812f51c6322f30e785de9801b67e96ed"
+     }
+    ],
+    "receiver": "b9264e0866a4a86ac075c62d47f75f63812f51c6322f30e785de9801b67e96ed",
+    "signer": "23ced4300a4bf282bf94a4fcd2b0af32ad291ef531f544f6d7d283e8ff1e684a",
+    "ts": 1796328721915212196
+   },
+   {
+    "actions": [
+     {
+      "kind": "Transfer",
+      "near": 0.042499999999999996
+     }
+    ],
+    "hash": "BEBpJp6w1YUGdbT6k7r3gLtnTakTQvaMmQ26gLP3Wkp4",
+    "height": 227411024,
+    "logs": [],
+    "ok": true,
+    "receipt_transfers": [
+     {
+      "from": "3fb56deeaa026afe28210136c1198d05a16b00e5eae9648e151b6fe0e3846721",
+      "near": 0.042499999999999996,
+      "to": "23ced4300a4bf282bf94a4fcd2b0af32ad291ef531f544f6d7d283e8ff1e684a"
+     }
+    ],
+    "receiver": "23ced4300a4bf282bf94a4fcd2b0af32ad291ef531f544f6d7d283e8ff1e684a",
+    "signer": "3fb56deeaa026afe28210136c1198d05a16b00e5eae9648e151b6fe0e3846721",
+    "ts": 1796328867802446748
+   },
+   {
+    "actions": [
+     {
+      "kind": "Transfer",
+      "near": 523846.0336391
+     }
+    ],
+    "hash": "DfHSjFKTFkbHNzz1SkrEF33GWJh6hPjXcXdMa8cdPaSZ",
+    "height": 227411775,
+    "logs": [],
+    "ok": true,
+    "receipt_transfers": [
+     {
+      "from": "23ced4300a4bf282bf94a4fcd2b0af32ad291ef531f544f6d7d283e8ff1e684a",
+      "near": 523846.0336391,
+      "to": "21388e7d6ca13daa09f351b4124aa03be99177eb429c3ee049fb313052b96014"
+     }
+    ],
+    "receiver": "21388e7d6ca13daa09f351b4124aa03be99177eb429c3ee049fb313052b96014",
+    "signer": "23ced4300a4bf282bf94a4fcd2b0af32ad291ef531f544f6d7d283e8ff1e684a",
+    "ts": 1796329322109260069
+   },
+   {
+    "actions": [
+     {
+      "kind": "Transfer",
+      "near": 0.042499999999999996
+     }
+    ],
+    "hash": "5TVaLSFC4Hz7fmQiS4JfgWZ8ho9UrRZNYC9BBJ8EYr4j",
+    "height": 227412028,
+    "logs": [],
+    "ok": true,
+    "receipt_transfers": [
+     {
+      "from": "3fb56deeaa026afe28210136c1198d05a16b00e5eae9648e151b6fe0e3846721",
+      "near": 0.042499999999999996,
+      "to": "23ced4300a4bf282bf94a4fcd2b0af32ad291ef531f544f6d7d283e8ff1e684a"
+     }
+    ],
+    "receiver": "23ced4300a4bf282bf94a4fcd2b0af32ad291ef531f544f6d7d283e8ff1e684a",
+    "signer": "3fb56deeaa026afe28210136c1198d05a16b00e5eae9648e151b6fe0e3846721",
+    "ts": 1796329469276101750
+   },
+   {
+    "actions": [
+     {
+      "kind": "Transfer",
+      "near": 523846.0336391
+     }
+    ],
+    "hash": "3Li2qQXDt8BHU6QTjZdNtzo8CyBMnPhUHCHm2S9fSNmr",
+    "height": 227412792,
+    "logs": [],
+    "ok": true,
+    "receipt_transfers": [
+     {
+      "from": "23ced4300a4bf282bf94a4fcd2b0af32ad291ef531f544f6d7d283e8ff1e684a",
+      "near": 523846.0336391,
+      "to": "a9b23787bec183c2dc4f18c734f8249bdb0cb72898033a592d6355df059b1220"
+     }
+    ],
+    "receiver": "a9b23787bec183c2dc4f18c734f8249bdb0cb72898033a592d6355df059b1220",
+    "signer": "23ced4300a4bf282bf94a4fcd2b0af32ad291ef531f544f6d7d283e8ff1e684a",
+    "ts": 1796329922124161107
+   },
+   {
+    "actions": [
+     {
+      "kind": "Transfer",
+      "near": 0.042499999999999996
+     }
+    ],
+    "hash": "AZDaVcSf75MgAYwus1b79JbsqMpj8dMAYrX6rpmpRKMQ",
+    "height": 227413237,
+    "logs": [],
+    "ok": true,
+    "receipt_transfers": [
+     {
+      "from": "3fb56deeaa026afe28210136c1198d05a16b00e5eae9648e151b6fe0e3846721",
+      "near": 0.042499999999999996,
+      "to": "23ced4300a4bf282bf94a4fcd2b0af32ad291ef531f544f6d7d283e8ff1e684a"
+     }
+    ],
+    "receiver": "23ced4300a4bf282bf94a4fcd2b0af32ad291ef531f544f6d7d283e8ff1e684a",
+    "signer": "3fb56deeaa026afe28210136c1198d05a16b00e5eae9648e151b6fe0e3846721",
+    "ts": 1796330188323537619
+   },
+   {
+    "actions": [
+     {
+      "kind": "Transfer",
+      "near": 523846.0336391
+     }
+    ],
+    "hash": "2D1xTKaadtQcu2gvJ6Rntf2gxuRKrwoQ6pKP133KDrL8",
+    "height": 227413396,
+    "logs": [],
+    "ok": true,
+    "receipt_transfers": [
+     {
+      "from": "23ced4300a4bf282bf94a4fcd2b0af32ad291ef531f544f6d7d283e8ff1e684a",
+      "near": 523846.0336391,
+      "to": "b8170d891ec1a39b95fbfef185fb593c26d7debab12338a8a5e4a7e740f7868b"
+     }
+    ],
+    "receiver": "b8170d891ec1a39b95fbfef185fb593c26d7debab12338a8a5e4a7e740f7868b",
+    "signer": "23ced4300a4bf282bf94a4fcd2b0af32ad291ef531f544f6d7d283e8ff1e684a",
+    "ts": 1796330282055449622
+   },
+   {
+    "actions": [
+     {
+      "kind": "Transfer",
+      "near": 0.042499999999999996
+     }
+    ],
+    "hash": "BkVey4H19U66hht3SArV5KcuKswUy1WaYJB4j2DLrzKn",
+    "height": 227413756,
+    "logs": [],
+    "ok": true,
+    "receipt_transfers": [
+     {
+      "from": "3fb56deeaa026afe28210136c1198d05a16b00e5eae9648e151b6fe0e3846721",
+      "near": 0.042499999999999996,
+      "to": "23ced4300a4bf282bf94a4fcd2b0af32ad291ef531f544f6d7d283e8ff1e684a"
+     }
+    ],
+    "receiver": "23ced4300a4bf282bf94a4fcd2b0af32ad291ef531f544f6d7d283e8ff1e684a",
+    "signer": "3fb56deeaa026afe28210136c1198d05a16b00e5eae9648e151b6fe0e3846721",
+    "ts": 1796330490057124204
+   },
+   {
+    "actions": [
+     {
+      "kind": "Transfer",
+      "near": 785769.05045865
+     }
+    ],
+    "hash": "GnGAqHuzMLi66yD5NeKkDanrzUvKhxC3oWQ9Uq7KuoWu",
+    "height": 227413906,
+    "logs": [],
+    "ok": true,
+    "receipt_transfers": [
+     {
+      "from": "23ced4300a4bf282bf94a4fcd2b0af32ad291ef531f544f6d7d283e8ff1e684a",
+      "near": 785769.05045865,
+      "to": "fd06d9c6c1dacfa2f079f704b015a01cd96945408765ad8c5c2b216bf10f5493"
+     }
+    ],
+    "receiver": "fd06d9c6c1dacfa2f079f704b015a01cd96945408765ad8c5c2b216bf10f5493",
+    "signer": "23ced4300a4bf282bf94a4fcd2b0af32ad291ef531f544f6d7d283e8ff1e684a",
+    "ts": 1796330582571773395
+   },
+   {
+    "actions": [
+     {
+      "kind": "Transfer",
+      "near": 0.042499999999999996
+     }
+    ],
+    "hash": "CJsbyv7U4Arzk894KFNipHWe5twPnF8sAYPw8rURcWyH",
+    "height": 227414152,
+    "logs": [],
+    "ok": true,
+    "receipt_transfers": [
+     {
+      "from": "3fb56deeaa026afe28210136c1198d05a16b00e5eae9648e151b6fe0e3846721",
+      "near": 0.042499999999999996,
+      "to": "23ced4300a4bf282bf94a4fcd2b0af32ad291ef531f544f6d7d283e8ff1e684a"
+     }
+    ],
+    "receiver": "23ced4300a4bf282bf94a4fcd2b0af32ad291ef531f544f6d7d283e8ff1e684a",
+    "signer": "3fb56deeaa026afe28210136c1198d05a16b00e5eae9648e151b6fe0e3846721",
+    "ts": 1796330728940361289
+   },
+   {
+    "actions": [
+     {
+      "kind": "Transfer",
+      "near": 785769.05045865
+     }
+    ],
+    "hash": "Hwj7x22x9qeXuAni5zm5hD3WZR7yaE8HGm6Pnk96Mn35",
+    "height": 227414825,
+    "logs": [],
+    "ok": true,
+    "receipt_transfers": [
+     {
+      "from": "23ced4300a4bf282bf94a4fcd2b0af32ad291ef531f544f6d7d283e8ff1e684a",
+      "near": 785769.05045865,
+      "to": "8a70f4632f877c6e6b6872cb297878f3592c34d8f9e9e8f845f01220a8d227b2"
+     }
+    ],
+    "receiver": "8a70f4632f877c6e6b6872cb297878f3592c34d8f9e9e8f845f01220a8d227b2",
+    "signer": "23ced4300a4bf282bf94a4fcd2b0af32ad291ef531f544f6d7d283e8ff1e684a",
+    "ts": 1796331122156535001
+   },
+   {
+    "actions": [
+     {
+      "kind": "Transfer",
+      "near": 0.042499999999999996
+     }
+    ],
+    "hash": "APrCnnPyTf7rm5FXcW7QbJYSCs4fz1noafAqTUhuZJyf",
+    "height": 227415083,
+    "logs": [],
+    "ok": true,
+    "receipt_transfers": [
+     {
+      "from": "3fb56deeaa026afe28210136c1198d05a16b00e5eae9648e151b6fe0e3846721",
+      "near": 0.042499999999999996,
+      "to": "23ced4300a4bf282bf94a4fcd2b0af32ad291ef531f544f6d7d283e8ff1e684a"
+     }
+    ],
+    "receiver": "23ced4300a4bf282bf94a4fcd2b0af32ad291ef531f544f6d7d283e8ff1e684a",
+    "signer": "3fb56deeaa026afe28210136c1198d05a16b00e5eae9648e151b6fe0e3846721",
+    "ts": 1796331269780792579
+   },
+   {
+    "actions": [
+     {
+      "kind": "Transfer",
+      "near": 785769.05045865
+     }
+    ],
+    "hash": "YmhVJAhKsJ2rQybiD5jRpiv1PmiJyeWsWPfSPLKGxXU",
+    "height": 227415862,
+    "logs": [],
+    "ok": true,
+    "receipt_transfers": [
+     {
+      "from": "23ced4300a4bf282bf94a4fcd2b0af32ad291ef531f544f6d7d283e8ff1e684a",
+      "near": 785769.05045865,
+      "to": "6c59ecf9d6af8a170b9660cede929ce5842e293ca5c993792806185cc1ec6a08"
+     }
+    ],
+    "receiver": "6c59ecf9d6af8a170b9660cede929ce5842e293ca5c993792806185cc1ec6a08",
+    "signer": "23ced4300a4bf282bf94a4fcd2b0af32ad291ef531f544f6d7d283e8ff1e684a",
+    "ts": 1796331723784271051
+   },
+   {
+    "actions": [
+     {
+      "kind": "Transfer",
+      "near": 0.042499999999999996
+     }
+    ],
+    "hash": "FtU7e7a3Qai9uPVc7hAJDmU3sUH9hCJGUkrypbnyrNjS",
+    "height": 227416106,
+    "logs": [],
+    "ok": true,
+    "receipt_transfers": [
+     {
+      "from": "3fb56deeaa026afe28210136c1198d05a16b00e5eae9648e151b6fe0e3846721",
+      "near": 0.042499999999999996,
+      "to": "23ced4300a4bf282bf94a4fcd2b0af32ad291ef531f544f6d7d283e8ff1e684a"
+     }
+    ],
+    "receiver": "23ced4300a4bf282bf94a4fcd2b0af32ad291ef531f544f6d7d283e8ff1e684a",
+    "signer": "3fb56deeaa026afe28210136c1198d05a16b00e5eae9648e151b6fe0e3846721",
+    "ts": 1796331870466844805
+   },
+   {
+    "actions": [
+     {
+      "kind": "Transfer",
+      "near": 785769.05045865
+     }
+    ],
+    "hash": "EtHxuzJ5Ps7tyx9ZREmJiPqEimXy18JRvXeKu8CqJkE7",
+    "height": 227416882,
+    "logs": [],
+    "ok": true,
+    "receipt_transfers": [
+     {
+      "from": "23ced4300a4bf282bf94a4fcd2b0af32ad291ef531f544f6d7d283e8ff1e684a",
+      "near": 785769.05045865,
+      "to": "d0d42c68b551b23062c0e03a4868c67f1513350f5f306db6a875326e9792a7f4"
+     }
+    ],
+    "receiver": "d0d42c68b551b23062c0e03a4868c67f1513350f5f306db6a875326e9792a7f4",
+    "signer": "23ced4300a4bf282bf94a4fcd2b0af32ad291ef531f544f6d7d283e8ff1e684a",
+    "ts": 1796332322846793598
+   },
+   {
+    "actions": [
+     {
+      "kind": "Transfer",
+      "near": 0.042499999999999996
+     }
+    ],
+    "hash": "AVPnDoBdcLST6rbEkmNrszncVEgLeFKJM5FbAAEM6Hgb",
+    "height": 227417343,
+    "logs": [],
+    "ok": true,
+    "receipt_transfers": [
+     {
+      "from": "3fb56deeaa026afe28210136c1198d05a16b00e5eae9648e151b6fe0e3846721",
+      "near": 0.042499999999999996,
+      "to": "23ced4300a4bf282bf94a4fcd2b0af32ad291ef531f544f6d7d283e8ff1e684a"
+     }
+    ],
+    "receiver": "23ced4300a4bf282bf94a4fcd2b0af32ad291ef531f544f6d7d283e8ff1e684a",
+    "signer": "3fb56deeaa026afe28210136c1198d05a16b00e5eae9648e151b6fe0e3846721",
+    "ts": 1796332589471956596
+   },
+   {
+    "actions": [
+     {
+      "kind": "Transfer",
+      "near": 785769.05045865
+     }
+    ],
+    "hash": "ndXP4g73tnaAsQhsA6G2S7jw3YmetKqmCxaY4hAQfjN",
+    "height": 227417911,
+    "logs": [],
+    "ok": true,
+    "receipt_transfers": [
+     {
+      "from": "23ced4300a4bf282bf94a4fcd2b0af32ad291ef531f544f6d7d283e8ff1e684a",
+      "near": 785769.05045865,
+      "to": "a1d4a7eb0422103651aba911a30cfb26543341398b8647f9f6fbd0b60dc72513"
+     }
+    ],
+    "receiver": "a1d4a7eb0422103651aba911a30cfb26543341398b8647f9f6fbd0b60dc72513",
+    "signer": "23ced4300a4bf282bf94a4fcd2b0af32ad291ef531f544f6d7d283e8ff1e684a",
+    "ts": 1796332923195937364
+   },
+   {
+    "actions": [
+     {
+      "kind": "Transfer",
+      "near": 0.042499999999999996
+     }
+    ],
+    "hash": "5VkCXFC4YMY8FQ3N6Dz4zwh8HQQ7kj6NeV7WMs7khAwD",
+    "height": 227418282,
+    "logs": [],
+    "ok": true,
+    "receipt_transfers": [
+     {
+      "from": "3fb56deeaa026afe28210136c1198d05a16b00e5eae9648e151b6fe0e3846721",
+      "near": 0.042499999999999996,
+      "to": "23ced4300a4bf282bf94a4fcd2b0af32ad291ef531f544f6d7d283e8ff1e684a"
+     }
+    ],
+    "receiver": "23ced4300a4bf282bf94a4fcd2b0af32ad291ef531f544f6d7d283e8ff1e684a",
+    "signer": "3fb56deeaa026afe28210136c1198d05a16b00e5eae9648e151b6fe0e3846721",
+    "ts": 1796333140975120713
+   },
+   {
+    "actions": [
+     {
+      "kind": "Transfer",
+      "near": 785769.05045865
+     }
+    ],
+    "hash": "8JAqoxUNZG32TMng5HtqZvbSk2AdzGVebLgbcDVQdbX9",
+    "height": 227418935,
+    "logs": [],
+    "ok": true,
+    "receipt_transfers": [
+     {
+      "from": "23ced4300a4bf282bf94a4fcd2b0af32ad291ef531f544f6d7d283e8ff1e684a",
+      "near": 785769.05045865,
+      "to": "72e4edc469375cc9701e07b6384c56b6be93fc717979213becfe31ed53a4a8f8"
+     }
+    ],
+    "receiver": "72e4edc469375cc9701e07b6384c56b6be93fc717979213becfe31ed53a4a8f8",
+    "signer": "23ced4300a4bf282bf94a4fcd2b0af32ad291ef531f544f6d7d283e8ff1e684a",
+    "ts": 1796333522086142883
+   },
+   {
+    "actions": [
+     {
+      "kind": "Transfer",
+      "near": 0.042499999999999996
+     }
+    ],
+    "hash": "FTHG9w8kcok5P9GGuqdqti9Xt2mNiHJ7QV8ie6HmCwr4",
+    "height": 227419156,
+    "logs": [],
+    "ok": true,
+    "receipt_transfers": [
+     {
+      "from": "3fb56deeaa026afe28210136c1198d05a16b00e5eae9648e151b6fe0e3846721",
+      "near": 0.042499999999999996,
+      "to": "23ced4300a4bf282bf94a4fcd2b0af32ad291ef531f544f6d7d283e8ff1e684a"
+     }
+    ],
+    "receiver": "23ced4300a4bf282bf94a4fcd2b0af32ad291ef531f544f6d7d283e8ff1e684a",
+    "signer": "3fb56deeaa026afe28210136c1198d05a16b00e5eae9648e151b6fe0e3846721",
+    "ts": 1796333650872946565
+   },
+   {
+    "actions": [
+     {
+      "kind": "Transfer",
+      "near": 261923.01681955
+     }
+    ],
+    "hash": "AJiT5nFSmPGkSQhHQZMuK66yKSJ8s3kL5G1g2jsz4Esz",
+    "height": 227419972,
+    "logs": [],
+    "ok": true,
+    "receipt_transfers": [
+     {
+      "from": "23ced4300a4bf282bf94a4fcd2b0af32ad291ef531f544f6d7d283e8ff1e684a",
+      "near": 261923.01681955,
+      "to": "bc97c260d5a5e4b114e12765c222a71b1feac353ea99b7002cfde4109dadb5cc"
+     }
+    ],
+    "receiver": "bc97c260d5a5e4b114e12765c222a71b1feac353ea99b7002cfde4109dadb5cc",
+    "signer": "23ced4300a4bf282bf94a4fcd2b0af32ad291ef531f544f6d7d283e8ff1e684a",
+    "ts": 1796334122032141654
+   },
+   {
+    "actions": [
+     {
+      "kind": "Transfer",
+      "near": 0.042499999999999996
+     }
+    ],
+    "hash": "Ak5JXSQShvEEC3pArCgnX3V3tcwDLEWTn1gHXEgtiNQK",
+    "height": 227420193,
+    "logs": [],
+    "ok": true,
+    "receipt_transfers": [
+     {
+      "from": "3fb56deeaa026afe28210136c1198d05a16b00e5eae9648e151b6fe0e3846721",
+      "near": 0.042499999999999996,
+      "to": "23ced4300a4bf282bf94a4fcd2b0af32ad291ef531f544f6d7d283e8ff1e684a"
+     }
+    ],
+    "receiver": "23ced4300a4bf282bf94a4fcd2b0af32ad291ef531f544f6d7d283e8ff1e684a",
+    "signer": "3fb56deeaa026afe28210136c1198d05a16b00e5eae9648e151b6fe0e3846721",
+    "ts": 1796334248412120749
+   },
+   {
+    "actions": [
+     {
+      "kind": "Transfer",
+      "near": 22373.0
+     }
+    ],
+    "hash": "AFwvRUpwbHHZKEgHPKBQqQcwn7v2g5o9Psfd6Afthj9T",
+    "height": 227421009,
+    "logs": [],
+    "ok": true,
+    "receipt_transfers": [
+     {
+      "from": "23ced4300a4bf282bf94a4fcd2b0af32ad291ef531f544f6d7d283e8ff1e684a",
+      "near": 22373.0,
+      "to": "dc71124e67f7beed5efb78fdcece28e62821aa44f5e0ae55c02012393c1b8524"
+     }
+    ],
+    "receiver": "dc71124e67f7beed5efb78fdcece28e62821aa44f5e0ae55c02012393c1b8524",
+    "signer": "23ced4300a4bf282bf94a4fcd2b0af32ad291ef531f544f6d7d283e8ff1e684a",
+    "ts": 1796334723085279555
+   },
+   {
+    "actions": [
+     {
+      "kind": "Transfer",
+      "near": 0.042499999999999996
+     }
+    ],
+    "hash": "BGApVf156QbHHhd7dnKzuibB5DMHoAiQ5EkStwHdAkbG",
+    "height": 227421279,
+    "logs": [],
+    "ok": true,
+    "receipt_transfers": [
+     {
+      "from": "3fb56deeaa026afe28210136c1198d05a16b00e5eae9648e151b6fe0e3846721",
+      "near": 0.042499999999999996,
+      "to": "23ced4300a4bf282bf94a4fcd2b0af32ad291ef531f544f6d7d283e8ff1e684a"
+     }
+    ],
+    "receiver": "23ced4300a4bf282bf94a4fcd2b0af32ad291ef531f544f6d7d283e8ff1e684a",
+    "signer": "3fb56deeaa026afe28210136c1198d05a16b00e5eae9648e151b6fe0e3846721",
+    "ts": 1796334877876994068
+   },
+   {
+    "actions": [
+     {
+      "kind": "Transfer",
+      "near": 30000.0
+     }
+    ],
+    "hash": "FoDhSDi2nESRSsDKqSbF1atbkWbm386kRbq1udA3mr3L",
+    "height": 227422056,
+    "logs": [],
+    "ok": true,
+    "receipt_transfers": [
+     {
+      "from": "23ced4300a4bf282bf94a4fcd2b0af32ad291ef531f544f6d7d283e8ff1e684a",
+      "near": 30000.0,
+      "to": "0f0d1bdd296ebc066d8fb84e23b1b2687385d1ccf6f28c861a09164f0a7f92c9"
+     }
+    ],
+    "receiver": "0f0d1bdd296ebc066d8fb84e23b1b2687385d1ccf6f28c861a09164f0a7f92c9",
+    "signer": "23ced4300a4bf282bf94a4fcd2b0af32ad291ef531f544f6d7d283e8ff1e684a",
+    "ts": 1796335322699246173
    }
   ],
   "25813871189e04dd014b1089360602c3411be16b1913ded2ed99cce5c87d93f7": [
@@ -9803,6 +10867,51 @@
     "ts": 1790812501526349404
    }
   ],
+  "6c59ecf9d6af8a170b9660cede929ce5842e293ca5c993792806185cc1ec6a08": [
+   {
+    "actions": [
+     {
+      "kind": "Transfer",
+      "near": 785769.05045865
+     }
+    ],
+    "hash": "YmhVJAhKsJ2rQybiD5jRpiv1PmiJyeWsWPfSPLKGxXU",
+    "height": 227415862,
+    "logs": [],
+    "ok": true,
+    "receipt_transfers": [
+     {
+      "from": "23ced4300a4bf282bf94a4fcd2b0af32ad291ef531f544f6d7d283e8ff1e684a",
+      "near": 785769.05045865,
+      "to": "6c59ecf9d6af8a170b9660cede929ce5842e293ca5c993792806185cc1ec6a08"
+     }
+    ],
+    "receiver": "6c59ecf9d6af8a170b9660cede929ce5842e293ca5c993792806185cc1ec6a08",
+    "signer": "23ced4300a4bf282bf94a4fcd2b0af32ad291ef531f544f6d7d283e8ff1e684a",
+    "ts": 1796331723784271051
+   },
+   {
+    "actions": [
+     {
+      "kind": "FunctionCall",
+      "method": "deposit_and_stake",
+      "near": 785769.00045865
+     }
+    ],
+    "hash": "49i5jixWcFsdSoEjPqGshmL9pzAfWRGewbAiwg5P8Do6",
+    "height": 227424675,
+    "logs": [
+     "@6c59ecf9d6af8a170b9660cede929ce5842e293ca5c993792806185cc1ec6a08 deposited 785769000458650000000000000000. New unstaked balance is 785769000458650000000000000000",
+     "@6c59ecf9d6af8a170b9660cede929ce5842e293ca5c993792806185cc1ec6a08 staking 785769000458649999999999999999. Received 775791840935506437969209563383 new staking shares. Total 1 unstaked balance and 775791840935506437969209563383 staking shares",
+     "Contract total staked balance is 22574147500013899563121206140559. Total number of shares 22287516351960021470371156256389"
+    ],
+    "ok": true,
+    "receipt_transfers": [],
+    "receiver": "bitwise_2.poolv1.near",
+    "signer": "6c59ecf9d6af8a170b9660cede929ce5842e293ca5c993792806185cc1ec6a08",
+    "ts": 1796336824113288278
+   }
+  ],
   "6f5c3a9bef60f71fedaeb1a0c33804082639b34103ab4c3cd60e466c160e926b": [
    {
     "actions": [
@@ -10184,6 +11293,49 @@
     "receiver": "23ced4300a4bf282bf94a4fcd2b0af32ad291ef531f544f6d7d283e8ff1e684a",
     "signer": "72e4edc469375cc9701e07b6384c56b6be93fc717979213becfe31ed53a4a8f8",
     "ts": 1793277422899410466
+   },
+   {
+    "actions": [
+     {
+      "kind": "Transfer",
+      "near": 785769.05045865
+     }
+    ],
+    "hash": "8JAqoxUNZG32TMng5HtqZvbSk2AdzGVebLgbcDVQdbX9",
+    "height": 227418935,
+    "logs": [],
+    "ok": true,
+    "receipt_transfers": [
+     {
+      "from": "23ced4300a4bf282bf94a4fcd2b0af32ad291ef531f544f6d7d283e8ff1e684a",
+      "near": 785769.05045865,
+      "to": "72e4edc469375cc9701e07b6384c56b6be93fc717979213becfe31ed53a4a8f8"
+     }
+    ],
+    "receiver": "72e4edc469375cc9701e07b6384c56b6be93fc717979213becfe31ed53a4a8f8",
+    "signer": "23ced4300a4bf282bf94a4fcd2b0af32ad291ef531f544f6d7d283e8ff1e684a",
+    "ts": 1796333522086142883
+   },
+   {
+    "actions": [
+     {
+      "kind": "FunctionCall",
+      "method": "deposit_and_stake",
+      "near": 785769.1021236605
+     }
+    ],
+    "hash": "9tZ1yH7BSfcVMCLKHHzk35cgPfWCVx8kXnVk2cnxb44W",
+    "height": 227424676,
+    "logs": [
+     "@72e4edc469375cc9701e07b6384c56b6be93fc717979213becfe31ed53a4a8f8 deposited 785769102123660462499998951424. New unstaked balance is 785769102123660462499998951424",
+     "@72e4edc469375cc9701e07b6384c56b6be93fc717979213becfe31ed53a4a8f8 staking 785769102123660462499998951423. Received 775791941309643849083415986379 new staking shares. Total 1 unstaked balance and 775791941309643849083415986379 staking shares",
+     "Contract total staked balance is 23359916602137560025621205091983. Total number of shares 23063308293269665319454572242768"
+    ],
+    "ok": true,
+    "receipt_transfers": [],
+    "receiver": "bitwise_2.poolv1.near",
+    "signer": "72e4edc469375cc9701e07b6384c56b6be93fc717979213becfe31ed53a4a8f8",
+    "ts": 1796336824630692845
    }
   ],
   "7992cd2dc974e4a14ae6c027f3763b5e8b31977d228a59d5e903e4cfcc7d9a24": [
@@ -10681,6 +11833,51 @@
     "ts": 1795821422499205473
    }
   ],
+  "8a70f4632f877c6e6b6872cb297878f3592c34d8f9e9e8f845f01220a8d227b2": [
+   {
+    "actions": [
+     {
+      "kind": "Transfer",
+      "near": 785769.05045865
+     }
+    ],
+    "hash": "Hwj7x22x9qeXuAni5zm5hD3WZR7yaE8HGm6Pnk96Mn35",
+    "height": 227414825,
+    "logs": [],
+    "ok": true,
+    "receipt_transfers": [
+     {
+      "from": "23ced4300a4bf282bf94a4fcd2b0af32ad291ef531f544f6d7d283e8ff1e684a",
+      "near": 785769.05045865,
+      "to": "8a70f4632f877c6e6b6872cb297878f3592c34d8f9e9e8f845f01220a8d227b2"
+     }
+    ],
+    "receiver": "8a70f4632f877c6e6b6872cb297878f3592c34d8f9e9e8f845f01220a8d227b2",
+    "signer": "23ced4300a4bf282bf94a4fcd2b0af32ad291ef531f544f6d7d283e8ff1e684a",
+    "ts": 1796331122156535001
+   },
+   {
+    "actions": [
+     {
+      "kind": "FunctionCall",
+      "method": "deposit_and_stake",
+      "near": 785769.00045865
+     }
+    ],
+    "hash": "9VqkyQs34DnDAfm9WkbH1CGReovK3k4dVv5j3dbUpJxe",
+    "height": 227425203,
+    "logs": [
+     "@8a70f4632f877c6e6b6872cb297878f3592c34d8f9e9e8f845f01220a8d227b2 deposited 785769000458650000000000000000. New unstaked balance is 785769000458650000000000000000",
+     "@8a70f4632f877c6e6b6872cb297878f3592c34d8f9e9e8f845f01220a8d227b2 staking 785769000458649999999999999999. Received 775791840935506437969209563383 new staking shares. Total 1 unstaked balance and 775791840935506437969209563383 staking shares",
+     "Contract total staked balance is 25687211901814610488121204043404. Total number of shares 25361053182522294815557585034363"
+    ],
+    "ok": true,
+    "receipt_transfers": [],
+    "receiver": "bitwise_2.poolv1.near",
+    "signer": "8a70f4632f877c6e6b6872cb297878f3592c34d8f9e9e8f845f01220a8d227b2",
+    "ts": 1796337124081090527
+   }
+  ],
   "8a9d3ceb13def4d60ba8377145f598323c95ae167e19162b382e7dc21ca95bbf": [
    {
     "actions": [
@@ -11061,6 +12258,51 @@
     "ts": 1790812802962439801
    }
   ],
+  "961828f1bebb45ecb1cac26e69ccfeb36cfe611dce893a906d167d287d1aec2a": [
+   {
+    "actions": [
+     {
+      "kind": "Transfer",
+      "near": 157153.81009173
+     }
+    ],
+    "hash": "EkCCTFQxoFkcCzBuLs9Ljn2HHnEqiPC5mPd9K1FmThUm",
+    "height": 227409307,
+    "logs": [],
+    "ok": true,
+    "receipt_transfers": [
+     {
+      "from": "23ced4300a4bf282bf94a4fcd2b0af32ad291ef531f544f6d7d283e8ff1e684a",
+      "near": 157153.81009173,
+      "to": "961828f1bebb45ecb1cac26e69ccfeb36cfe611dce893a906d167d287d1aec2a"
+     }
+    ],
+    "receiver": "961828f1bebb45ecb1cac26e69ccfeb36cfe611dce893a906d167d287d1aec2a",
+    "signer": "23ced4300a4bf282bf94a4fcd2b0af32ad291ef531f544f6d7d283e8ff1e684a",
+    "ts": 1796327824251333750
+   },
+   {
+    "actions": [
+     {
+      "kind": "FunctionCall",
+      "method": "deposit_and_stake",
+      "near": 157153.76009173
+     }
+    ],
+    "hash": "7mBjCEhbVoBXpyA2MJJhpCEmZqm2ovujSVj61X8heWRQ",
+    "height": 227425202,
+    "logs": [
+     "@961828f1bebb45ecb1cac26e69ccfeb36cfe611dce893a906d167d287d1aec2a deposited 157153760091730000000000000000. New unstaked balance is 157153760091730000000000000000",
+     "@961828f1bebb45ecb1cac26e69ccfeb36cfe611dce893a906d167d287d1aec2a staking 157153760091729999999999999998. Received 155158328694994040671142582507 new staking shares. Total 2 unstaked balance and 155158328694994040671142582507 staking shares",
+     "Contract total staked balance is 24744289141264230488121204043405. Total number of shares 24430103012891794336917232888473"
+    ],
+    "ok": true,
+    "receipt_transfers": [],
+    "receiver": "bitwise_2.poolv1.near",
+    "signer": "961828f1bebb45ecb1cac26e69ccfeb36cfe611dce893a906d167d287d1aec2a",
+    "ts": 1796337123561810902
+   }
+  ],
   "9c468a7f2555c517179444334821a3309229d682e6a89e735e72f4ac2f36d52a": [
    {
     "actions": [
@@ -11151,6 +12393,96 @@
     "ts": 1790812923413795623
    }
   ],
+  "a1d4a7eb0422103651aba911a30cfb26543341398b8647f9f6fbd0b60dc72513": [
+   {
+    "actions": [
+     {
+      "kind": "Transfer",
+      "near": 785769.05045865
+     }
+    ],
+    "hash": "ndXP4g73tnaAsQhsA6G2S7jw3YmetKqmCxaY4hAQfjN",
+    "height": 227417911,
+    "logs": [],
+    "ok": true,
+    "receipt_transfers": [
+     {
+      "from": "23ced4300a4bf282bf94a4fcd2b0af32ad291ef531f544f6d7d283e8ff1e684a",
+      "near": 785769.05045865,
+      "to": "a1d4a7eb0422103651aba911a30cfb26543341398b8647f9f6fbd0b60dc72513"
+     }
+    ],
+    "receiver": "a1d4a7eb0422103651aba911a30cfb26543341398b8647f9f6fbd0b60dc72513",
+    "signer": "23ced4300a4bf282bf94a4fcd2b0af32ad291ef531f544f6d7d283e8ff1e684a",
+    "ts": 1796332923195937364
+   },
+   {
+    "actions": [
+     {
+      "kind": "FunctionCall",
+      "method": "deposit_and_stake",
+      "near": 785769.00045865
+     }
+    ],
+    "hash": "GJVNqLbgDsvZGmeEz6gYBLWZdrV5jVXYmpx55NAdpsLk",
+    "height": 227424777,
+    "logs": [
+     "@a1d4a7eb0422103651aba911a30cfb26543341398b8647f9f6fbd0b60dc72513 deposited 785769000458650000000000000000. New unstaked balance is 785769000458650000000000000000",
+     "@a1d4a7eb0422103651aba911a30cfb26543341398b8647f9f6fbd0b60dc72513 staking 785769000458649999999999999999. Received 775791840935506437969209563383 new staking shares. Total 1 unstaked balance and 775791840935506437969209563383 staking shares",
+     "Contract total staked balance is 24429981621080770488121204043407. Total number of shares 24119786355501806255574947723459"
+    ],
+    "ok": true,
+    "receipt_transfers": [],
+    "receiver": "bitwise_2.poolv1.near",
+    "signer": "a1d4a7eb0422103651aba911a30cfb26543341398b8647f9f6fbd0b60dc72513",
+    "ts": 1796336881919136339
+   }
+  ],
+  "a9b23787bec183c2dc4f18c734f8249bdb0cb72898033a592d6355df059b1220": [
+   {
+    "actions": [
+     {
+      "kind": "Transfer",
+      "near": 523846.0336391
+     }
+    ],
+    "hash": "3Li2qQXDt8BHU6QTjZdNtzo8CyBMnPhUHCHm2S9fSNmr",
+    "height": 227412792,
+    "logs": [],
+    "ok": true,
+    "receipt_transfers": [
+     {
+      "from": "23ced4300a4bf282bf94a4fcd2b0af32ad291ef531f544f6d7d283e8ff1e684a",
+      "near": 523846.0336391,
+      "to": "a9b23787bec183c2dc4f18c734f8249bdb0cb72898033a592d6355df059b1220"
+     }
+    ],
+    "receiver": "a9b23787bec183c2dc4f18c734f8249bdb0cb72898033a592d6355df059b1220",
+    "signer": "23ced4300a4bf282bf94a4fcd2b0af32ad291ef531f544f6d7d283e8ff1e684a",
+    "ts": 1796329922124161107
+   },
+   {
+    "actions": [
+     {
+      "kind": "FunctionCall",
+      "method": "deposit_and_stake",
+      "near": 523845.9836391
+     }
+    ],
+    "hash": "5asKC2T9phBmDBmSLcDmJpqQsCQjxYXzcS5TvMwwvqWq",
+    "height": 227424674,
+    "logs": [
+     "@a9b23787bec183c2dc4f18c734f8249bdb0cb72898033a592d6355df059b1220 deposited 523845983639100000000000000000. New unstaked balance is 523845983639100000000000000000",
+     "@a9b23787bec183c2dc4f18c734f8249bdb0cb72898033a592d6355df059b1220 staking 523845983639099999999999999999. Received 517194544168626272428348321351 new staking shares. Total 1 unstaked balance and 517194544168626272428348321351 staking shares",
+     "Contract total staked balance is 21054994152460509563121206140559. Total number of shares 20787652178807518686194283540741"
+    ],
+    "ok": true,
+    "receipt_transfers": [],
+    "receiver": "bitwise_2.poolv1.near",
+    "signer": "a9b23787bec183c2dc4f18c734f8249bdb0cb72898033a592d6355df059b1220",
+    "ts": 1796336823590702640
+   }
+  ],
   "aa648a5cef0c8bcac7b1ae889bf381eb1df0e99131e97cf6125abb4457f3a13e": [
    {
     "actions": [
@@ -11239,6 +12571,96 @@
     "receiver": "bitwise_2.poolv1.near",
     "signer": "b33d48725ff20ebfab110f287f99a657a5b7be5957382dcf4472d0fba81d0456",
     "ts": 1790812381738857595
+   }
+  ],
+  "b8170d891ec1a39b95fbfef185fb593c26d7debab12338a8a5e4a7e740f7868b": [
+   {
+    "actions": [
+     {
+      "kind": "Transfer",
+      "near": 523846.0336391
+     }
+    ],
+    "hash": "2D1xTKaadtQcu2gvJ6Rntf2gxuRKrwoQ6pKP133KDrL8",
+    "height": 227413396,
+    "logs": [],
+    "ok": true,
+    "receipt_transfers": [
+     {
+      "from": "23ced4300a4bf282bf94a4fcd2b0af32ad291ef531f544f6d7d283e8ff1e684a",
+      "near": 523846.0336391,
+      "to": "b8170d891ec1a39b95fbfef185fb593c26d7debab12338a8a5e4a7e740f7868b"
+     }
+    ],
+    "receiver": "b8170d891ec1a39b95fbfef185fb593c26d7debab12338a8a5e4a7e740f7868b",
+    "signer": "23ced4300a4bf282bf94a4fcd2b0af32ad291ef531f544f6d7d283e8ff1e684a",
+    "ts": 1796330282055449622
+   },
+   {
+    "actions": [
+     {
+      "kind": "FunctionCall",
+      "method": "deposit_and_stake",
+      "near": 523845.9836391
+     }
+    ],
+    "hash": "64sUQJD5MxEb5jkBQzn5homtpoAttDgh5cZXTZSB13Wy",
+    "height": 227424675,
+    "logs": [
+     "@b8170d891ec1a39b95fbfef185fb593c26d7debab12338a8a5e4a7e740f7868b deposited 523845983639100000000000000000. New unstaked balance is 523845983639100000000000000000",
+     "@b8170d891ec1a39b95fbfef185fb593c26d7debab12338a8a5e4a7e740f7868b staking 523845983639099999999999999999. Received 517194544168626272428348321351 new staking shares. Total 1 unstaked balance and 517194544168626272428348321351 staking shares",
+     "Contract total staked balance is 21788378499555249563121206140559. Total number of shares 21511724511024515032401946693006"
+    ],
+    "ok": true,
+    "receipt_transfers": [],
+    "receiver": "bitwise_2.poolv1.near",
+    "signer": "b8170d891ec1a39b95fbfef185fb593c26d7debab12338a8a5e4a7e740f7868b",
+    "ts": 1796336824113288278
+   }
+  ],
+  "b9264e0866a4a86ac075c62d47f75f63812f51c6322f30e785de9801b67e96ed": [
+   {
+    "actions": [
+     {
+      "kind": "Transfer",
+      "near": 157153.81009173
+     }
+    ],
+    "hash": "751vMSsn7erJriArRtSU5uiCdRDxSP3nTFFYCecrFmcm",
+    "height": 227410782,
+    "logs": [],
+    "ok": true,
+    "receipt_transfers": [
+     {
+      "from": "23ced4300a4bf282bf94a4fcd2b0af32ad291ef531f544f6d7d283e8ff1e684a",
+      "near": 157153.81009173,
+      "to": "b9264e0866a4a86ac075c62d47f75f63812f51c6322f30e785de9801b67e96ed"
+     }
+    ],
+    "receiver": "b9264e0866a4a86ac075c62d47f75f63812f51c6322f30e785de9801b67e96ed",
+    "signer": "23ced4300a4bf282bf94a4fcd2b0af32ad291ef531f544f6d7d283e8ff1e684a",
+    "ts": 1796328721915212196
+   },
+   {
+    "actions": [
+     {
+      "kind": "FunctionCall",
+      "method": "deposit_and_stake",
+      "near": 157153.76009173
+     }
+    ],
+    "hash": "8hwVtPdPg5EhnHvaebB7r9harYfSUQEFLypf7cVooR3c",
+    "height": 227425202,
+    "logs": [
+     "@b9264e0866a4a86ac075c62d47f75f63812f51c6322f30e785de9801b67e96ed deposited 157153760091730000000000000000. New unstaked balance is 157153760091730000000000000000",
+     "@b9264e0866a4a86ac075c62d47f75f63812f51c6322f30e785de9801b67e96ed staking 157153760091729999999999999998. Received 155158328694994040671142582507 new staking shares. Total 2 unstaked balance and 155158328694994040671142582507 staking shares",
+     "Contract total staked balance is 24901442901355960488121204043404. Total number of shares 24585261341586788377588375470980"
+    ],
+    "ok": true,
+    "receipt_transfers": [],
+    "receiver": "bitwise_2.poolv1.near",
+    "signer": "b9264e0866a4a86ac075c62d47f75f63812f51c6322f30e785de9801b67e96ed",
+    "ts": 1796337123561810902
    }
   ],
   "bc97c260d5a5e4b114e12765c222a71b1feac353ea99b7002cfde4109dadb5cc": [
@@ -11355,6 +12777,49 @@
     "receiver": "23ced4300a4bf282bf94a4fcd2b0af32ad291ef531f544f6d7d283e8ff1e684a",
     "signer": "bc97c260d5a5e4b114e12765c222a71b1feac353ea99b7002cfde4109dadb5cc",
     "ts": 1794578222075701422
+   },
+   {
+    "actions": [
+     {
+      "kind": "Transfer",
+      "near": 261923.01681955
+     }
+    ],
+    "hash": "AJiT5nFSmPGkSQhHQZMuK66yKSJ8s3kL5G1g2jsz4Esz",
+    "height": 227419972,
+    "logs": [],
+    "ok": true,
+    "receipt_transfers": [
+     {
+      "from": "23ced4300a4bf282bf94a4fcd2b0af32ad291ef531f544f6d7d283e8ff1e684a",
+      "near": 261923.01681955,
+      "to": "bc97c260d5a5e4b114e12765c222a71b1feac353ea99b7002cfde4109dadb5cc"
+     }
+    ],
+    "receiver": "bc97c260d5a5e4b114e12765c222a71b1feac353ea99b7002cfde4109dadb5cc",
+    "signer": "23ced4300a4bf282bf94a4fcd2b0af32ad291ef531f544f6d7d283e8ff1e684a",
+    "ts": 1796334122032141654
+   },
+   {
+    "actions": [
+     {
+      "kind": "FunctionCall",
+      "method": "deposit_and_stake",
+      "near": 261923.06848456047
+     }
+    ],
+    "hash": "E9hpjNMGY4FHN9UzcLTpBxxEWjy9YSGQjDVE32m6EPoZ",
+    "height": 227424677,
+    "logs": [
+     "@bc97c260d5a5e4b114e12765c222a71b1feac353ea99b7002cfde4109dadb5cc deposited 261923068484560462499998951424. New unstaked balance is 261923068484560462499998951424",
+     "@bc97c260d5a5e4b114e12765c222a71b1feac353ea99b7002cfde4109dadb5cc staking 261923068484560462499998951423. Received 258597347775883518001693502317 new staking shares. Total 1 unstaked balance and 258597347775883518001693502317 staking shares",
+     "Contract total staked balance is 23621839670622120488121204043407. Total number of shares 23321905641045548837456265745085"
+    ],
+    "ok": true,
+    "receipt_transfers": [],
+    "receiver": "bitwise_2.poolv1.near",
+    "signer": "bc97c260d5a5e4b114e12765c222a71b1feac353ea99b7002cfde4109dadb5cc",
+    "ts": 1796336825055712405
    }
   ],
   "c10bae04ffbad00ac6098464c05e1c7fa5069af8a9282099860cdd5fbd56bd26": [
@@ -11852,6 +13317,51 @@
     "ts": 1795617602691344772
    }
   ],
+  "d0d42c68b551b23062c0e03a4868c67f1513350f5f306db6a875326e9792a7f4": [
+   {
+    "actions": [
+     {
+      "kind": "Transfer",
+      "near": 785769.05045865
+     }
+    ],
+    "hash": "EtHxuzJ5Ps7tyx9ZREmJiPqEimXy18JRvXeKu8CqJkE7",
+    "height": 227416882,
+    "logs": [],
+    "ok": true,
+    "receipt_transfers": [
+     {
+      "from": "23ced4300a4bf282bf94a4fcd2b0af32ad291ef531f544f6d7d283e8ff1e684a",
+      "near": 785769.05045865,
+      "to": "d0d42c68b551b23062c0e03a4868c67f1513350f5f306db6a875326e9792a7f4"
+     }
+    ],
+    "receiver": "d0d42c68b551b23062c0e03a4868c67f1513350f5f306db6a875326e9792a7f4",
+    "signer": "23ced4300a4bf282bf94a4fcd2b0af32ad291ef531f544f6d7d283e8ff1e684a",
+    "ts": 1796332322846793598
+   },
+   {
+    "actions": [
+     {
+      "kind": "FunctionCall",
+      "method": "deposit_and_stake",
+      "near": 785769.00045865
+     }
+    ],
+    "hash": "A8F4qAgMYUu6wvLz3eFzXZKwSZJUVxquW7KjXFQKQTKh",
+    "height": 227425204,
+    "logs": [
+     "@d0d42c68b551b23062c0e03a4868c67f1513350f5f306db6a875326e9792a7f4 deposited 785769000458650000000000000000. New unstaked balance is 785769000458650000000000000000",
+     "@d0d42c68b551b23062c0e03a4868c67f1513350f5f306db6a875326e9792a7f4 staking 785769000458649999999999999999. Received 775791840935506437969209563383 new staking shares. Total 1 unstaked balance and 775791840935506437969209563383 staking shares",
+     "Contract total staked balance is 27258749902731910488121204043404. Total number of shares 26912636864393307691496004161129"
+    ],
+    "ok": true,
+    "receipt_transfers": [],
+    "receiver": "bitwise_2.poolv1.near",
+    "signer": "d0d42c68b551b23062c0e03a4868c67f1513350f5f306db6a875326e9792a7f4",
+    "ts": 1796337124619552179
+   }
+  ],
   "d0f46f15684105dcb9e929b977e343688dc4f96c43f50b4f4602bbc2bfa8a74a": [
    {
     "actions": [
@@ -12096,6 +13606,96 @@
     "receiver": "23ced4300a4bf282bf94a4fcd2b0af32ad291ef531f544f6d7d283e8ff1e684a",
     "signer": "d835c1c4d20ef0fb06ecb562a0093c64ce752f0573d4c0ec8074ae02f33e149d",
     "ts": 1795201622446754845
+   }
+  ],
+  "da83485c6f591b7b61f78e6aa488913df3468d82b046b48eaaba81e67951d816": [
+   {
+    "actions": [
+     {
+      "kind": "Transfer",
+      "near": 157153.81009173
+     }
+    ],
+    "hash": "9WPotbTEGCTrR4KdQyD8EAwCmoGfyBPPBkgtEg6hqqJH",
+    "height": 227408299,
+    "logs": [],
+    "ok": true,
+    "receipt_transfers": [
+     {
+      "from": "23ced4300a4bf282bf94a4fcd2b0af32ad291ef531f544f6d7d283e8ff1e684a",
+      "near": 157153.81009173,
+      "to": "da83485c6f591b7b61f78e6aa488913df3468d82b046b48eaaba81e67951d816"
+     }
+    ],
+    "receiver": "da83485c6f591b7b61f78e6aa488913df3468d82b046b48eaaba81e67951d816",
+    "signer": "23ced4300a4bf282bf94a4fcd2b0af32ad291ef531f544f6d7d283e8ff1e684a",
+    "ts": 1796327224436777200
+   },
+   {
+    "actions": [
+     {
+      "kind": "FunctionCall",
+      "method": "deposit_and_stake",
+      "near": 157153.76009173
+     }
+    ],
+    "hash": "DUphWsFzwWQ6Jm1AKmQivZFwrj4X3UmsCzx8EYPbiZyT",
+    "height": 227424883,
+    "logs": [
+     "@da83485c6f591b7b61f78e6aa488913df3468d82b046b48eaaba81e67951d816 deposited 157153760091730000000000000000. New unstaked balance is 157153760091730000000000000000",
+     "@da83485c6f591b7b61f78e6aa488913df3468d82b046b48eaaba81e67951d816 staking 157153760091729999999999999998. Received 155158328694994040671142582507 new staking shares. Total 2 unstaked balance and 155158328694994040671142582507 staking shares",
+     "Contract total staked balance is 24587135381172500488121204043406. Total number of shares 24274944684196800296246090305966"
+    ],
+    "ok": true,
+    "receipt_transfers": [],
+    "receiver": "bitwise_2.poolv1.near",
+    "signer": "da83485c6f591b7b61f78e6aa488913df3468d82b046b48eaaba81e67951d816",
+    "ts": 1796336942292141957
+   }
+  ],
+  "dc71124e67f7beed5efb78fdcece28e62821aa44f5e0ae55c02012393c1b8524": [
+   {
+    "actions": [
+     {
+      "kind": "Transfer",
+      "near": 22373.0
+     }
+    ],
+    "hash": "AFwvRUpwbHHZKEgHPKBQqQcwn7v2g5o9Psfd6Afthj9T",
+    "height": 227421009,
+    "logs": [],
+    "ok": true,
+    "receipt_transfers": [
+     {
+      "from": "23ced4300a4bf282bf94a4fcd2b0af32ad291ef531f544f6d7d283e8ff1e684a",
+      "near": 22373.0,
+      "to": "dc71124e67f7beed5efb78fdcece28e62821aa44f5e0ae55c02012393c1b8524"
+     }
+    ],
+    "receiver": "dc71124e67f7beed5efb78fdcece28e62821aa44f5e0ae55c02012393c1b8524",
+    "signer": "23ced4300a4bf282bf94a4fcd2b0af32ad291ef531f544f6d7d283e8ff1e684a",
+    "ts": 1796334723085279555
+   },
+   {
+    "actions": [
+     {
+      "kind": "FunctionCall",
+      "method": "deposit_and_stake",
+      "near": 22372.95
+     }
+    ],
+    "hash": "D9DR3gnzWhB2FK8H8fA9pL8StnSfyveX6k9vyb1Y3f2S",
+    "height": 227424678,
+    "logs": [
+     "@dc71124e67f7beed5efb78fdcece28e62821aa44f5e0ae55c02012393c1b8524 deposited 22372950000000000000000000000. New unstaked balance is 22372950000000000000000000000",
+     "@dc71124e67f7beed5efb78fdcece28e62821aa44f5e0ae55c02012393c1b8524 staking 22372949999999999999999999999. Received 22088873520750980149472414991 new staking shares. Total 1 unstaked balance and 22088873520750980149472414991 staking shares",
+     "Contract total staked balance is 23644212620622120488121204043407. Total number of shares 23343994514566299817605738160076"
+    ],
+    "ok": true,
+    "receipt_transfers": [],
+    "receiver": "bitwise_2.poolv1.near",
+    "signer": "dc71124e67f7beed5efb78fdcece28e62821aa44f5e0ae55c02012393c1b8524",
+    "ts": 1796336825707368524
    }
   ],
   "de4cd583a7fb40c3f9bb840326aafc4e1bd367382777352e0329cb6f7a9771bb": [
@@ -12817,6 +14417,51 @@
     "ts": 1791311041963038859
    }
   ],
+  "f84f6f0dadd13d5f6ca2abccec27e620748cf296cae32c0ca177b14a50c2c505": [
+   {
+    "actions": [
+     {
+      "kind": "Transfer",
+      "near": 209538.41345564
+     }
+    ],
+    "hash": "6W4rZkm3ACxd3Frys7EcCnMwLrs6eufbELW6naQMQzMr",
+    "height": 227407510,
+    "logs": [],
+    "ok": true,
+    "receipt_transfers": [
+     {
+      "from": "23ced4300a4bf282bf94a4fcd2b0af32ad291ef531f544f6d7d283e8ff1e684a",
+      "near": 209538.41345564,
+      "to": "f84f6f0dadd13d5f6ca2abccec27e620748cf296cae32c0ca177b14a50c2c505"
+     }
+    ],
+    "receiver": "f84f6f0dadd13d5f6ca2abccec27e620748cf296cae32c0ca177b14a50c2c505",
+    "signer": "23ced4300a4bf282bf94a4fcd2b0af32ad291ef531f544f6d7d283e8ff1e684a",
+    "ts": 1796326742386528765
+   },
+   {
+    "actions": [
+     {
+      "kind": "FunctionCall",
+      "method": "deposit_and_stake",
+      "near": 209538.36345564
+     }
+    ],
+    "hash": "9tAxxAwkZdW4TAoPgygAzRx41Fg3Ues78m3sWYbN5wJc",
+    "height": 227424674,
+    "logs": [
+     "@f84f6f0dadd13d5f6ca2abccec27e620748cf296cae32c0ca177b14a50c2c505 deposited 209538363455640000000000000000. New unstaked balance is 209538363455640000000000000000",
+     "@f84f6f0dadd13d5f6ca2abccec27e620748cf296cae32c0ca177b14a50c2c505 staking 209538363455639999999999999999. Received 206877788048370073779314830914 new staking shares. Total 1 unstaked balance and 206877788048370073779314830914 staking shares",
+     "Contract total staked balance is 21264532515916149563121206140559. Total number of shares 20994529966855888759973598371655"
+    ],
+    "ok": true,
+    "receipt_transfers": [],
+    "receiver": "bitwise_2.poolv1.near",
+    "signer": "f84f6f0dadd13d5f6ca2abccec27e620748cf296cae32c0ca177b14a50c2c505",
+    "ts": 1796336823590702640
+   }
+  ],
   "f9c16b87f417d159eac4069c8f767dc3c4771e5e87eaea7140ef5d0496bf75c7": [
    {
     "actions": [
@@ -13414,6 +15059,51 @@
     "receiver": "bitwise_2.poolv1.near",
     "signer": "fc9f541039781109266c795005bdae35645de607dab168687d8ac1ca18ed051e",
     "ts": 1791220621816452465
+   }
+  ],
+  "fd06d9c6c1dacfa2f079f704b015a01cd96945408765ad8c5c2b216bf10f5493": [
+   {
+    "actions": [
+     {
+      "kind": "Transfer",
+      "near": 785769.05045865
+     }
+    ],
+    "hash": "GnGAqHuzMLi66yD5NeKkDanrzUvKhxC3oWQ9Uq7KuoWu",
+    "height": 227413906,
+    "logs": [],
+    "ok": true,
+    "receipt_transfers": [
+     {
+      "from": "23ced4300a4bf282bf94a4fcd2b0af32ad291ef531f544f6d7d283e8ff1e684a",
+      "near": 785769.05045865,
+      "to": "fd06d9c6c1dacfa2f079f704b015a01cd96945408765ad8c5c2b216bf10f5493"
+     }
+    ],
+    "receiver": "fd06d9c6c1dacfa2f079f704b015a01cd96945408765ad8c5c2b216bf10f5493",
+    "signer": "23ced4300a4bf282bf94a4fcd2b0af32ad291ef531f544f6d7d283e8ff1e684a",
+    "ts": 1796330582571773395
+   },
+   {
+    "actions": [
+     {
+      "kind": "FunctionCall",
+      "method": "deposit_and_stake",
+      "near": 785769.00045865
+     }
+    ],
+    "hash": "CNffdaumLcTgeeRFYNBTVU64dPPuK6Nerxydw6HBHkvf",
+    "height": 227425203,
+    "logs": [
+     "@fd06d9c6c1dacfa2f079f704b015a01cd96945408765ad8c5c2b216bf10f5493 deposited 785769000458650000000000000000. New unstaked balance is 785769000458650000000000000000",
+     "@fd06d9c6c1dacfa2f079f704b015a01cd96945408765ad8c5c2b216bf10f5493 staking 785769000458649999999999999999. Received 775791840935506437969209563383 new staking shares. Total 1 unstaked balance and 775791840935506437969209563383 staking shares",
+     "Contract total staked balance is 26472980902273260488121204043404. Total number of shares 26136845023457801253526794597746"
+    ],
+    "ok": true,
+    "receipt_transfers": [],
+    "receiver": "bitwise_2.poolv1.near",
+    "signer": "fd06d9c6c1dacfa2f079f704b015a01cd96945408765ad8c5c2b216bf10f5493",
+    "ts": 1796337124081090527
    }
   ]
  },
@@ -14677,6 +16367,132 @@
    "height": 227272429,
    "near": 0.042499999999999996,
    "ts": 1796247930568562564
+  },
+  {
+   "from": "25ab96ddd0d9a8e0ab48b45c2ef7473a83c4ff7e49239b46613b3d688e024731",
+   "hash": "B3a5W6Hhecqf5E2BwBspa7QNiDLFAAz1QfB7KpwGFXoF",
+   "height": 227348154,
+   "near": 210000.0,
+   "ts": 1796291468483433564
+  },
+  {
+   "from": "af09768659017107aad46477428f1ca3c267ff8b95d96bb1ab8a272f8df7c8f6",
+   "hash": "giSajeeQLrCDD8wRbvqX41r2jTYo5SfAMQWScMdVPeY",
+   "height": 227400994,
+   "near": 7280998.28103913,
+   "ts": 1796322812520954811
+  },
+  {
+   "from": "3fb56deeaa026afe28210136c1198d05a16b00e5eae9648e151b6fe0e3846721",
+   "hash": "HTL3iZz7vueneS8JgcnLeL3cFf6rZsC3g8td25xdq43Y",
+   "height": 227407400,
+   "near": 0.042499999999999996,
+   "ts": 1796326674224951365
+  },
+  {
+   "from": "3fb56deeaa026afe28210136c1198d05a16b00e5eae9648e151b6fe0e3846721",
+   "hash": "2sZLZp84tBhGfY3qXsStAFrFydoQ28in7qhwQe7XNZrd",
+   "height": 227407737,
+   "near": 0.042499999999999996,
+   "ts": 1796326883214802767
+  },
+  {
+   "from": "3fb56deeaa026afe28210136c1198d05a16b00e5eae9648e151b6fe0e3846721",
+   "hash": "EorTjJhraEUuZFDmgA2HEoZQGgfjMDRx53mpiNizgjPa",
+   "height": 227408539,
+   "near": 0.042499999999999996,
+   "ts": 1796327368277858146
+  },
+  {
+   "from": "3fb56deeaa026afe28210136c1198d05a16b00e5eae9648e151b6fe0e3846721",
+   "hash": "AEkj7yA5bwrpe3bpHYSWtTbesYCySuVE9kWkDyRmRnS5",
+   "height": 227410037,
+   "near": 0.042499999999999996,
+   "ts": 1796328267874740141
+  },
+  {
+   "from": "3fb56deeaa026afe28210136c1198d05a16b00e5eae9648e151b6fe0e3846721",
+   "hash": "BEBpJp6w1YUGdbT6k7r3gLtnTakTQvaMmQ26gLP3Wkp4",
+   "height": 227411024,
+   "near": 0.042499999999999996,
+   "ts": 1796328867802446748
+  },
+  {
+   "from": "3fb56deeaa026afe28210136c1198d05a16b00e5eae9648e151b6fe0e3846721",
+   "hash": "5TVaLSFC4Hz7fmQiS4JfgWZ8ho9UrRZNYC9BBJ8EYr4j",
+   "height": 227412028,
+   "near": 0.042499999999999996,
+   "ts": 1796329469276101750
+  },
+  {
+   "from": "3fb56deeaa026afe28210136c1198d05a16b00e5eae9648e151b6fe0e3846721",
+   "hash": "AZDaVcSf75MgAYwus1b79JbsqMpj8dMAYrX6rpmpRKMQ",
+   "height": 227413237,
+   "near": 0.042499999999999996,
+   "ts": 1796330188323537619
+  },
+  {
+   "from": "3fb56deeaa026afe28210136c1198d05a16b00e5eae9648e151b6fe0e3846721",
+   "hash": "BkVey4H19U66hht3SArV5KcuKswUy1WaYJB4j2DLrzKn",
+   "height": 227413756,
+   "near": 0.042499999999999996,
+   "ts": 1796330490057124204
+  },
+  {
+   "from": "3fb56deeaa026afe28210136c1198d05a16b00e5eae9648e151b6fe0e3846721",
+   "hash": "CJsbyv7U4Arzk894KFNipHWe5twPnF8sAYPw8rURcWyH",
+   "height": 227414152,
+   "near": 0.042499999999999996,
+   "ts": 1796330728940361289
+  },
+  {
+   "from": "3fb56deeaa026afe28210136c1198d05a16b00e5eae9648e151b6fe0e3846721",
+   "hash": "APrCnnPyTf7rm5FXcW7QbJYSCs4fz1noafAqTUhuZJyf",
+   "height": 227415083,
+   "near": 0.042499999999999996,
+   "ts": 1796331269780792579
+  },
+  {
+   "from": "3fb56deeaa026afe28210136c1198d05a16b00e5eae9648e151b6fe0e3846721",
+   "hash": "FtU7e7a3Qai9uPVc7hAJDmU3sUH9hCJGUkrypbnyrNjS",
+   "height": 227416106,
+   "near": 0.042499999999999996,
+   "ts": 1796331870466844805
+  },
+  {
+   "from": "3fb56deeaa026afe28210136c1198d05a16b00e5eae9648e151b6fe0e3846721",
+   "hash": "AVPnDoBdcLST6rbEkmNrszncVEgLeFKJM5FbAAEM6Hgb",
+   "height": 227417343,
+   "near": 0.042499999999999996,
+   "ts": 1796332589471956596
+  },
+  {
+   "from": "3fb56deeaa026afe28210136c1198d05a16b00e5eae9648e151b6fe0e3846721",
+   "hash": "5VkCXFC4YMY8FQ3N6Dz4zwh8HQQ7kj6NeV7WMs7khAwD",
+   "height": 227418282,
+   "near": 0.042499999999999996,
+   "ts": 1796333140975120713
+  },
+  {
+   "from": "3fb56deeaa026afe28210136c1198d05a16b00e5eae9648e151b6fe0e3846721",
+   "hash": "FTHG9w8kcok5P9GGuqdqti9Xt2mNiHJ7QV8ie6HmCwr4",
+   "height": 227419156,
+   "near": 0.042499999999999996,
+   "ts": 1796333650872946565
+  },
+  {
+   "from": "3fb56deeaa026afe28210136c1198d05a16b00e5eae9648e151b6fe0e3846721",
+   "hash": "Ak5JXSQShvEEC3pArCgnX3V3tcwDLEWTn1gHXEgtiNQK",
+   "height": 227420193,
+   "near": 0.042499999999999996,
+   "ts": 1796334248412120749
+  },
+  {
+   "from": "3fb56deeaa026afe28210136c1198d05a16b00e5eae9648e151b6fe0e3846721",
+   "hash": "BGApVf156QbHHhd7dnKzuibB5DMHoAiQ5EkStwHdAkbG",
+   "height": 227421279,
+   "near": 0.042499999999999996,
+   "ts": 1796334877876994068
   }
  ],
  "hub_out": [
@@ -15449,6 +17265,118 @@
    "near": 1813.4396178379648,
    "to": "f166c0a5a5119414f18392cb20648ebe4bc6bcbbe18607047b79d928481ac779",
    "ts": 1796248022625710768
+  },
+  {
+   "hash": "6W4rZkm3ACxd3Frys7EcCnMwLrs6eufbELW6naQMQzMr",
+   "height": 227407510,
+   "near": 209538.41345564,
+   "to": "f84f6f0dadd13d5f6ca2abccec27e620748cf296cae32c0ca177b14a50c2c505",
+   "ts": 1796326742386528765
+  },
+  {
+   "hash": "9WPotbTEGCTrR4KdQyD8EAwCmoGfyBPPBkgtEg6hqqJH",
+   "height": 227408299,
+   "near": 157153.81009173,
+   "to": "da83485c6f591b7b61f78e6aa488913df3468d82b046b48eaaba81e67951d816",
+   "ts": 1796327224436777200
+  },
+  {
+   "hash": "EkCCTFQxoFkcCzBuLs9Ljn2HHnEqiPC5mPd9K1FmThUm",
+   "height": 227409307,
+   "near": 157153.81009173,
+   "to": "961828f1bebb45ecb1cac26e69ccfeb36cfe611dce893a906d167d287d1aec2a",
+   "ts": 1796327824251333750
+  },
+  {
+   "hash": "751vMSsn7erJriArRtSU5uiCdRDxSP3nTFFYCecrFmcm",
+   "height": 227410782,
+   "near": 157153.81009173,
+   "to": "b9264e0866a4a86ac075c62d47f75f63812f51c6322f30e785de9801b67e96ed",
+   "ts": 1796328721915212196
+  },
+  {
+   "hash": "DfHSjFKTFkbHNzz1SkrEF33GWJh6hPjXcXdMa8cdPaSZ",
+   "height": 227411775,
+   "near": 523846.0336391,
+   "to": "21388e7d6ca13daa09f351b4124aa03be99177eb429c3ee049fb313052b96014",
+   "ts": 1796329322109260069
+  },
+  {
+   "hash": "3Li2qQXDt8BHU6QTjZdNtzo8CyBMnPhUHCHm2S9fSNmr",
+   "height": 227412792,
+   "near": 523846.0336391,
+   "to": "a9b23787bec183c2dc4f18c734f8249bdb0cb72898033a592d6355df059b1220",
+   "ts": 1796329922124161107
+  },
+  {
+   "hash": "2D1xTKaadtQcu2gvJ6Rntf2gxuRKrwoQ6pKP133KDrL8",
+   "height": 227413396,
+   "near": 523846.0336391,
+   "to": "b8170d891ec1a39b95fbfef185fb593c26d7debab12338a8a5e4a7e740f7868b",
+   "ts": 1796330282055449622
+  },
+  {
+   "hash": "GnGAqHuzMLi66yD5NeKkDanrzUvKhxC3oWQ9Uq7KuoWu",
+   "height": 227413906,
+   "near": 785769.05045865,
+   "to": "fd06d9c6c1dacfa2f079f704b015a01cd96945408765ad8c5c2b216bf10f5493",
+   "ts": 1796330582571773395
+  },
+  {
+   "hash": "Hwj7x22x9qeXuAni5zm5hD3WZR7yaE8HGm6Pnk96Mn35",
+   "height": 227414825,
+   "near": 785769.05045865,
+   "to": "8a70f4632f877c6e6b6872cb297878f3592c34d8f9e9e8f845f01220a8d227b2",
+   "ts": 1796331122156535001
+  },
+  {
+   "hash": "YmhVJAhKsJ2rQybiD5jRpiv1PmiJyeWsWPfSPLKGxXU",
+   "height": 227415862,
+   "near": 785769.05045865,
+   "to": "6c59ecf9d6af8a170b9660cede929ce5842e293ca5c993792806185cc1ec6a08",
+   "ts": 1796331723784271051
+  },
+  {
+   "hash": "EtHxuzJ5Ps7tyx9ZREmJiPqEimXy18JRvXeKu8CqJkE7",
+   "height": 227416882,
+   "near": 785769.05045865,
+   "to": "d0d42c68b551b23062c0e03a4868c67f1513350f5f306db6a875326e9792a7f4",
+   "ts": 1796332322846793598
+  },
+  {
+   "hash": "ndXP4g73tnaAsQhsA6G2S7jw3YmetKqmCxaY4hAQfjN",
+   "height": 227417911,
+   "near": 785769.05045865,
+   "to": "a1d4a7eb0422103651aba911a30cfb26543341398b8647f9f6fbd0b60dc72513",
+   "ts": 1796332923195937364
+  },
+  {
+   "hash": "8JAqoxUNZG32TMng5HtqZvbSk2AdzGVebLgbcDVQdbX9",
+   "height": 227418935,
+   "near": 785769.05045865,
+   "to": "72e4edc469375cc9701e07b6384c56b6be93fc717979213becfe31ed53a4a8f8",
+   "ts": 1796333522086142883
+  },
+  {
+   "hash": "AJiT5nFSmPGkSQhHQZMuK66yKSJ8s3kL5G1g2jsz4Esz",
+   "height": 227419972,
+   "near": 261923.01681955,
+   "to": "bc97c260d5a5e4b114e12765c222a71b1feac353ea99b7002cfde4109dadb5cc",
+   "ts": 1796334122032141654
+  },
+  {
+   "hash": "AFwvRUpwbHHZKEgHPKBQqQcwn7v2g5o9Psfd6Afthj9T",
+   "height": 227421009,
+   "near": 22373.0,
+   "to": "dc71124e67f7beed5efb78fdcece28e62821aa44f5e0ae55c02012393c1b8524",
+   "ts": 1796334723085279555
+  },
+  {
+   "hash": "FoDhSDi2nESRSsDKqSbF1atbkWbm386kRbq1udA3mr3L",
+   "height": 227422056,
+   "near": 30000.0,
+   "to": "0f0d1bdd296ebc066d8fb84e23b1b2687385d1ccf6f28c861a09164f0a7f92c9",
+   "ts": 1796335322699246173
   }
  ],
  "pool_activity": {
@@ -15468,6 +17396,9 @@
   ],
   "0afacba385227af2cc8a39e7ec020d2bb7eca2fbd243ad8609978c68bad79ecd": [
    217984271
+  ],
+  "0f0d1bdd296ebc066d8fb84e23b1b2687385d1ccf6f28c861a09164f0a7f92c9": [
+   227424461
   ],
   "0fbe14e2efc88befe1e086593ebc2a9ab1d98ec6f6718f23424d0c2e259d4f6a": [
    222160795
@@ -15495,6 +17426,9 @@
   ],
   "1ae051814cb385f11242b19a29a40c9a7b33ea769589f8d37d551d7a66eb39fb": [
    218249592
+  ],
+  "21388e7d6ca13daa09f351b4124aa03be99177eb429c3ee049fb313052b96014": [
+   227424359
   ],
   "22271cd14a643969f647e2209eb37e9a16aca80853a34d301b3437fbaa0cf716": [
    219260777
@@ -15587,6 +17521,9 @@
   "69dfc7170056c9abbf679b4c6bbbefe80b80b796350f9be63e7e66f6e6139049": [
    217984473
   ],
+  "6c59ecf9d6af8a170b9660cede929ce5842e293ca5c993792806185cc1ec6a08": [
+   227424675
+  ],
   "6f5c3a9bef60f71fedaeb1a0c33804082639b34103ab4c3cd60e466c160e926b": [
    226521892
   ],
@@ -15607,7 +17544,8 @@
   "72e4edc469375cc9701e07b6384c56b6be93fc717979213becfe31ed53a4a8f8": [
    218107826,
    221879092,
-   222026016
+   222026016,
+   227424676
   ],
   "7992cd2dc974e4a14ae6c027f3763b5e8b31977d228a59d5e903e4cfcc7d9a24": [
    219260776
@@ -15642,6 +17580,9 @@
   "88ffdfd2c640765926c4b8abb776b97be3a2e8f67d2b0d0111801d2bff4205cb": [
    226522423
   ],
+  "8a70f4632f877c6e6b6872cb297878f3592c34d8f9e9e8f845f01220a8d227b2": [
+   227425203
+  ],
   "8a9d3ceb13def4d60ba8377145f598323c95ae167e19162b382e7dc21ca95bbf": [
    222161205,
    222332911,
@@ -15650,6 +17591,9 @@
   ],
   "8ae7df97b6af1fccead6bb7b2ce9096878508442dfa3ca6b053bf3a717183e5b": [
    217985285
+  ],
+  "8c2bde9807324f048866825b1c43ad3ca5cc792db0746308bdc0d15c9e940297": [
+   227639077
   ],
   "8da3458341cd5d3d04c4ba0b7b128a2963d9e06342780ef5d9f5109d59f8c3cb": [
    217988763
@@ -15663,6 +17607,9 @@
   "90480d4be453fd300153204bdade68111436f8dd0cbd79579ee307ae4070e76e": [
    217984979
   ],
+  "961828f1bebb45ecb1cac26e69ccfeb36cfe611dce893a906d167d287d1aec2a": [
+   227425202
+  ],
   "9a00031933695207a60a3af95cfaaadcea863812ecbc30400c109417dadf21b3": [
    217690243
   ],
@@ -15671,6 +17618,12 @@
   ],
   "a017b5cb7194e81ae6f2224753e53af95774af6d6117beb1ea4c23d37634547d": [
    217985187
+  ],
+  "a1d4a7eb0422103651aba911a30cfb26543341398b8647f9f6fbd0b60dc72513": [
+   227424777
+  ],
+  "a9b23787bec183c2dc4f18c734f8249bdb0cb72898033a592d6355df059b1220": [
+   227424674
   ],
   "aa2a2724a40d3f7b14b1ee66c72a97ebb6228b421163fc3588a3763059355f2d": [
    221190002
@@ -15683,15 +17636,23 @@
    220863516
   ],
   "ad7144cfda319908c70b81eddb894861cbd1b97288f16611947dc9c4f1498e3d": [
-   222615276
+   222615276,
+   227478226
   ],
   "b33d48725ff20ebfab110f287f99a657a5b7be5957382dcf4472d0fba81d0456": [
    217984270
   ],
+  "b8170d891ec1a39b95fbfef185fb593c26d7debab12338a8a5e4a7e740f7868b": [
+   227424675
+  ],
+  "b9264e0866a4a86ac075c62d47f75f63812f51c6322f30e785de9801b67e96ed": [
+   227425202
+  ],
   "bc97c260d5a5e4b114e12765c222a71b1feac353ea99b7002cfde4109dadb5cc": [
    220680034,
    224115617,
-   224268157
+   224268157,
+   227424677
   ],
   "c10bae04ffbad00ac6098464c05e1c7fa5069af8a9282099860cdd5fbd56bd26": [
    220837912
@@ -15720,6 +17681,9 @@
    225910512,
    226080619
   ],
+  "d0d42c68b551b23062c0e03a4868c67f1513350f5f306db6a875326e9792a7f4": [
+   227425204
+  ],
   "d0f46f15684105dcb9e929b977e343688dc4f96c43f50b4f4602bbc2bfa8a74a": [
    226521891
   ],
@@ -15733,6 +17697,12 @@
    219117723,
    225300189,
    225438451
+  ],
+  "da83485c6f591b7b61f78e6aa488913df3468d82b046b48eaaba81e67951d816": [
+   227424883
+  ],
+  "dc71124e67f7beed5efb78fdcece28e62821aa44f5e0ae55c02012393c1b8524": [
+   227424678
   ],
   "de4cd583a7fb40c3f9bb840326aafc4e1bd367382777352e0329cb6f7a9771bb": [
    217986206
@@ -15781,6 +17751,9 @@
   "f2962cf53d475c92d0545f906679903300236c792dd6c14d5306532592a17d22": [
    218827218
   ],
+  "f84f6f0dadd13d5f6ca2abccec27e620748cf296cae32c0ca177b14a50c2c505": [
+   227424674
+  ],
   "f9c16b87f417d159eac4069c8f767dc3c4771e5e87eaea7140ef5d0496bf75c7": [
    217986714
   ],
@@ -15789,6 +17762,9 @@
   ],
   "fc9f541039781109266c795005bdae35645de607dab168687d8ac1ca18ed051e": [
    218673305
+  ],
+  "fd06d9c6c1dacfa2f079f704b015a01cd96945408765ad8c5c2b216bf10f5493": [
+   227425203
   ],
   "meteor_his4.near": [
    226243641
@@ -16113,7 +18089,13 @@
    227125739,
    227168764,
    227212174,
-   227255341
+   227255341,
+   227298583,
+   227341668,
+   227384808,
+   227471014,
+   227514923,
+   227601017
   ],
   "patoutou.near": [
    223674407,
@@ -16122,6 +18104,9 @@
   ],
   "probe.ref-dev-team.near": [
    219753856
+  ],
+  "s189599.near": [
+   227345550
   ],
   "smoothkoala6706.near": [
    217811339,
@@ -16774,7 +18759,27 @@
    227261270,
    227261459,
    227261660,
-   227261852
+   227261852,
+   227408109,
+   227408309,
+   227408506,
+   227408712,
+   227408911,
+   227409111,
+   227409316,
+   227409519,
+   227409721,
+   227409913,
+   227556646,
+   227556845,
+   227557053,
+   227557254,
+   227557454,
+   227557652,
+   227557854,
+   227558060,
+   227558262,
+   227558463
   ]
  },
  "sources": {
