@@ -9457,6 +9457,94 @@
     "receiver": "23ced4300a4bf282bf94a4fcd2b0af32ad291ef531f544f6d7d283e8ff1e684a",
     "signer": "1e6ef8464ce09f96c6fc22583ead00fa0b65119128daa9732366d2a2e856e960",
     "ts": 1796637668007630808
+   },
+   {
+    "actions": [
+     {
+      "kind": "Transfer",
+      "near": 0.042499999999999996
+     }
+    ],
+    "hash": "FGM8eRniN1hf8bH7L4WXuxvwt5PLiYLPJRdpBUdFpB8m",
+    "height": 227990580,
+    "logs": [],
+    "ok": true,
+    "receipt_transfers": [
+     {
+      "from": "3fb56deeaa026afe28210136c1198d05a16b00e5eae9648e151b6fe0e3846721",
+      "near": 0.042499999999999996,
+      "to": "23ced4300a4bf282bf94a4fcd2b0af32ad291ef531f544f6d7d283e8ff1e684a"
+     }
+    ],
+    "receiver": "23ced4300a4bf282bf94a4fcd2b0af32ad291ef531f544f6d7d283e8ff1e684a",
+    "signer": "3fb56deeaa026afe28210136c1198d05a16b00e5eae9648e151b6fe0e3846721",
+    "ts": 1796661856624408142
+   },
+   {
+    "actions": [
+     {
+      "kind": "Transfer",
+      "near": 209549.3771254
+     }
+    ],
+    "hash": "76izdaHmLbq9VErtnMS4WxZnfubiPTmrpgfrEmRrUjfF",
+    "height": 227991403,
+    "logs": [],
+    "ok": true,
+    "receipt_transfers": [
+     {
+      "from": "23ced4300a4bf282bf94a4fcd2b0af32ad291ef531f544f6d7d283e8ff1e684a",
+      "near": 209549.3771254,
+      "to": "fb79675c31abbbb3cc52c47007378305ca2be8a5e2fb68ac1e54fb696ebdcb91"
+     }
+    ],
+    "receiver": "fb79675c31abbbb3cc52c47007378305ca2be8a5e2fb68ac1e54fb696ebdcb91",
+    "signer": "23ced4300a4bf282bf94a4fcd2b0af32ad291ef531f544f6d7d283e8ff1e684a",
+    "ts": 1796662322662276678
+   },
+   {
+    "actions": [
+     {
+      "kind": "Transfer",
+      "near": 0.042499999999999996
+     }
+    ],
+    "hash": "9vURcC71CMZaDzkBKvVKfGdPF9r6tySeUauvZJPT8QkA",
+    "height": 227997524,
+    "logs": [],
+    "ok": true,
+    "receipt_transfers": [
+     {
+      "from": "3fb56deeaa026afe28210136c1198d05a16b00e5eae9648e151b6fe0e3846721",
+      "near": 0.042499999999999996,
+      "to": "23ced4300a4bf282bf94a4fcd2b0af32ad291ef531f544f6d7d283e8ff1e684a"
+     }
+    ],
+    "receiver": "23ced4300a4bf282bf94a4fcd2b0af32ad291ef531f544f6d7d283e8ff1e684a",
+    "signer": "3fb56deeaa026afe28210136c1198d05a16b00e5eae9648e151b6fe0e3846721",
+    "ts": 1796665806404692410
+   },
+   {
+    "actions": [
+     {
+      "kind": "Transfer",
+      "near": 157162.2
+     }
+    ],
+    "hash": "3MWz74Jjayh3xkP3w3N1DwHzVvaR8EoRxVngSSEwLSgF",
+    "height": 227998233,
+    "logs": [],
+    "ok": true,
+    "receipt_transfers": [
+     {
+      "from": "23ced4300a4bf282bf94a4fcd2b0af32ad291ef531f544f6d7d283e8ff1e684a",
+      "near": 157162.2,
+      "to": "25813871189e04dd014b1089360602c3411be16b1913ded2ed99cce5c87d93f7"
+     }
+    ],
+    "receiver": "25813871189e04dd014b1089360602c3411be16b1913ded2ed99cce5c87d93f7",
+    "signer": "23ced4300a4bf282bf94a4fcd2b0af32ad291ef531f544f6d7d283e8ff1e684a",
+    "ts": 1796666222705772583
    }
   ],
   "25813871189e04dd014b1089360602c3411be16b1913ded2ed99cce5c87d93f7": [
@@ -9569,6 +9657,28 @@
     "receiver": "23ced4300a4bf282bf94a4fcd2b0af32ad291ef531f544f6d7d283e8ff1e684a",
     "signer": "25813871189e04dd014b1089360602c3411be16b1913ded2ed99cce5c87d93f7",
     "ts": 1793826661396047682
+   },
+   {
+    "actions": [
+     {
+      "kind": "Transfer",
+      "near": 157162.2
+     }
+    ],
+    "hash": "3MWz74Jjayh3xkP3w3N1DwHzVvaR8EoRxVngSSEwLSgF",
+    "height": 227998233,
+    "logs": [],
+    "ok": true,
+    "receipt_transfers": [
+     {
+      "from": "23ced4300a4bf282bf94a4fcd2b0af32ad291ef531f544f6d7d283e8ff1e684a",
+      "near": 157162.2,
+      "to": "25813871189e04dd014b1089360602c3411be16b1913ded2ed99cce5c87d93f7"
+     }
+    ],
+    "receiver": "25813871189e04dd014b1089360602c3411be16b1913ded2ed99cce5c87d93f7",
+    "signer": "23ced4300a4bf282bf94a4fcd2b0af32ad291ef531f544f6d7d283e8ff1e684a",
+    "ts": 1796666222705772583
    }
   ],
   "2b01e8ca6b082d15f1959c858109565b53534a2c8e1c3f62db67c4b82623c387": [
@@ -10037,6 +10147,26 @@
     "receiver": "bitwise_2.poolv1.near",
     "signer": "432766610e6d7069916d5207202505f46244539b905bb73e66e7ff3094e7b4c5",
     "ts": 1790633041222587069
+   },
+   {
+    "actions": [
+     {
+      "kind": "FunctionCall",
+      "method": "unstake_all",
+      "near": 0.0
+     }
+    ],
+    "hash": "GaW2U8UQ48nFv9mj8f17KWfx8z6VWLTcwu5bbZhQCGoG",
+    "height": 228011243,
+    "logs": [
+     "@432766610e6d7069916d5207202505f46244539b905bb73e66e7ff3094e7b4c5 unstaking 52671583227785694262132775072. Spent 51978635774014222507979497944 staking shares. Total 52671583227785694262132775073 unstaked balance and 0 staking shares",
+     "Contract total staked balance is 27227594116564536258968263534612. Total number of shares 26869387834178790731195478166216"
+    ],
+    "ok": true,
+    "receipt_transfers": [],
+    "receiver": "bitwise_2.poolv1.near",
+    "signer": "432766610e6d7069916d5207202505f46244539b905bb73e66e7ff3094e7b4c5",
+    "ts": 1796673782169138458
    }
   ],
   "46fbd02c9dd7b9946cf2b58b180f4d5ded44b9eae153797527bbdc7cec8b9346": [
@@ -14347,6 +14477,26 @@
     "receiver": "bitwise_2.poolv1.near",
     "signer": "f166c0a5a5119414f18392cb20648ebe4bc6bcbbe18607047b79d928481ac779",
     "ts": 1796251321982485399
+   },
+   {
+    "actions": [
+     {
+      "kind": "FunctionCall",
+      "method": "unstake_all",
+      "near": 0.0
+     }
+    ],
+    "hash": "AnNWEjXUMVk4JwhtciKp5KSUgPLyuA7RgHSRLAFg3rZ3",
+    "height": 228011243,
+    "logs": [
+     "@f166c0a5a5119414f18392cb20648ebe4bc6bcbbe18607047b79d928481ac779 unstaking 1814611794764768019310434307. Spent 1790738758381411355987758596 staking shares. Total 1814611794764768019310434308 unstaked balance and 0 staking shares",
+     "Contract total staked balance is 27225779504769771490948953100306. Total number of shares 26867597095420409319839490407620"
+    ],
+    "ok": true,
+    "receipt_transfers": [],
+    "receiver": "bitwise_2.poolv1.near",
+    "signer": "f166c0a5a5119414f18392cb20648ebe4bc6bcbbe18607047b79d928481ac779",
+    "ts": 1796673782169138458
    }
   ],
   "f17a11905a5ee355f54d98f379cf2e25ccbee70068cfebab0df0b0ad5af72adf": [
@@ -15036,6 +15186,50 @@
     "receiver": "1e6ef8464ce09f96c6fc22583ead00fa0b65119128daa9732366d2a2e856e960",
     "signer": "fb79675c31abbbb3cc52c47007378305ca2be8a5e2fb68ac1e54fb696ebdcb91",
     "ts": 1795628682033652012
+   },
+   {
+    "actions": [
+     {
+      "kind": "Transfer",
+      "near": 209549.3771254
+     }
+    ],
+    "hash": "76izdaHmLbq9VErtnMS4WxZnfubiPTmrpgfrEmRrUjfF",
+    "height": 227991403,
+    "logs": [],
+    "ok": true,
+    "receipt_transfers": [
+     {
+      "from": "23ced4300a4bf282bf94a4fcd2b0af32ad291ef531f544f6d7d283e8ff1e684a",
+      "near": 209549.3771254,
+      "to": "fb79675c31abbbb3cc52c47007378305ca2be8a5e2fb68ac1e54fb696ebdcb91"
+     }
+    ],
+    "receiver": "fb79675c31abbbb3cc52c47007378305ca2be8a5e2fb68ac1e54fb696ebdcb91",
+    "signer": "23ced4300a4bf282bf94a4fcd2b0af32ad291ef531f544f6d7d283e8ff1e684a",
+    "ts": 1796662322662276678
+   },
+   {
+    "actions": [
+     {
+      "kind": "Transfer",
+      "near": 209549.37629041047
+     }
+    ],
+    "hash": "BPRSgWdWMgfdVfYsYCWx7oVjtMa8EonDSTtAGofjCGWY",
+    "height": 227991755,
+    "logs": [],
+    "ok": true,
+    "receipt_transfers": [
+     {
+      "from": "fb79675c31abbbb3cc52c47007378305ca2be8a5e2fb68ac1e54fb696ebdcb91",
+      "near": 209549.37629041047,
+      "to": "25ab96ddd0d9a8e0ab48b45c2ef7473a83c4ff7e49239b46613b3d688e024731"
+     }
+    ],
+    "receiver": "25ab96ddd0d9a8e0ab48b45c2ef7473a83c4ff7e49239b46613b3d688e024731",
+    "signer": "fb79675c31abbbb3cc52c47007378305ca2be8a5e2fb68ac1e54fb696ebdcb91",
+    "ts": 1796662521420024564
    }
   ],
   "fc9f541039781109266c795005bdae35645de607dab168687d8ac1ca18ed051e": [
@@ -15147,7 +15341,7 @@
    "account": "fb79675c31abbbb3cc52c47007378305ca2be8a5e2fb68ac1e54fb696ebdcb91",
    "first_funding_tx": "2N7MALynzDFoSPK31PgfrY6Qh6nZzkjHY89HGYw3tqwf",
    "reason": "no deposit_and_stake into the NRR pool",
-   "received_near": 3973409.0245229797
+   "received_near": 4182958.40164838
   }
  ],
  "hub_in": [
@@ -16522,6 +16716,20 @@
    "height": 227948051,
    "near": 157161.19363635,
    "ts": 1796637668007630808
+  },
+  {
+   "from": "3fb56deeaa026afe28210136c1198d05a16b00e5eae9648e151b6fe0e3846721",
+   "hash": "FGM8eRniN1hf8bH7L4WXuxvwt5PLiYLPJRdpBUdFpB8m",
+   "height": 227990580,
+   "near": 0.042499999999999996,
+   "ts": 1796661856624408142
+  },
+  {
+   "from": "3fb56deeaa026afe28210136c1198d05a16b00e5eae9648e151b6fe0e3846721",
+   "hash": "9vURcC71CMZaDzkBKvVKfGdPF9r6tySeUauvZJPT8QkA",
+   "height": 227997524,
+   "near": 0.042499999999999996,
+   "ts": 1796665806404692410
   }
  ],
  "hub_out": [
@@ -17406,6 +17614,20 @@
    "near": 30000.0,
    "to": "0f0d1bdd296ebc066d8fb84e23b1b2687385d1ccf6f28c861a09164f0a7f92c9",
    "ts": 1796335322699246173
+  },
+  {
+   "hash": "76izdaHmLbq9VErtnMS4WxZnfubiPTmrpgfrEmRrUjfF",
+   "height": 227991403,
+   "near": 209549.3771254,
+   "to": "fb79675c31abbbb3cc52c47007378305ca2be8a5e2fb68ac1e54fb696ebdcb91",
+   "ts": 1796662322662276678
+  },
+  {
+   "hash": "3MWz74Jjayh3xkP3w3N1DwHzVvaR8EoRxVngSSEwLSgF",
+   "height": 227998233,
+   "near": 157162.2,
+   "to": "25813871189e04dd014b1089360602c3411be16b1913ded2ed99cce5c87d93f7",
+   "ts": 1796666222705772583
   }
  ],
  "pool_activity": {
@@ -17508,7 +17730,8 @@
    217985896
   ],
   "432766610e6d7069916d5207202505f46244539b905bb73e66e7ff3094e7b4c5": [
-   217689935
+   217689935,
+   228011243
   ],
   "46fbd02c9dd7b9946cf2b58b180f4d5ded44b9eae153797527bbdc7cec8b9346": [
    217985690
@@ -17604,6 +17827,9 @@
   ],
   "8439d57e4e65306dfdf28786037ac5491a9bfab8d149906f38f4bdd1f36c2632": [
    219260776
+  ],
+  "85f012e7d5125ee0fe82c0b3433a7c4ca24d5fb4bf134a9ff34964aff084997c": [
+   228028348
   ],
   "88db836bdfa4ae5b82a9d92ad732572b2e8d77fab5fb2e5ef6f262bd0b77821d": [
    217986715
@@ -17781,7 +18007,8 @@
    222161205,
    222332602,
    222544828,
-   227278371
+   227278371,
+   228011243
   ],
   "f17a11905a5ee355f54d98f379cf2e25ccbee70068cfebab0df0b0ad5af72adf": [
    218110286
@@ -18142,7 +18369,9 @@
    227773392,
    227817055,
    227903196,
-   227946520
+   227946520,
+   227989572,
+   228076264
   ],
   "patoutou.near": [
    223674407,
@@ -18846,7 +19075,17 @@
    227860605,
    227860809,
    227861015,
-   227861213
+   227861213,
+   228009403,
+   228009611,
+   228009815,
+   228010022,
+   228010231,
+   228010433,
+   228010641,
+   228010847,
+   228011051,
+   228011257
   ]
  },
  "sources": {
