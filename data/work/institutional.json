@@ -21,12 +21,12 @@
    "unstaked": 0.0
   },
   "svrn_bitwise.near": {
-   "staked": 8905.8570000725,
+   "staked": 11770.534053522813,
    "unstaked": 0.0
   }
  },
- "date": "2026-12-08",
- "height": 228035484,
+ "date": "2026-12-10",
+ "height": 228329369,
  "holder": "SVRN, Inc. (Nasdaq: SVRN)",
  "holder_type": "listed treasury company",
  "observed_pool": "svrn_bitwise.poolv1.near",

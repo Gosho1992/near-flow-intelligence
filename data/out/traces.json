@@ -5373,6 +5373,82 @@
  },
  {
   "account": "432766610e6d7069916d5207202505f46244539b905bb73e66e7ff3094e7b4c5",
+  "confidence": "probable beyond the custody hub",
+  "kind": "redemption",
+  "near": 52671.583228,
+  "status": "confirmed sequence",
+  "steps": [
+   {
+    "account": "432766610e6d7069916d5207202505f46244539b905bb73e66e7ff3094e7b4c5",
+    "account_label": "NRR basket account (rule A: hub funding, then deposit_and_stake)",
+    "hash": "GaW2U8UQ48nFv9mj8f17KWfx8z6VWLTcwu5bbZhQCGoG",
+    "height": 228011243,
+    "near": 52671.583228,
+    "status": "observed",
+    "time": "2026-12-07 20:03 UTC",
+    "ts": 1796673782169138458,
+    "type": "unstake"
+   },
+   {
+    "account": "432766610e6d7069916d5207202505f46244539b905bb73e66e7ff3094e7b4c5",
+    "account_label": "NRR basket account (rule A: hub funding, then deposit_and_stake)",
+    "hash": "G28spQAG5Ew5RNX5rjjmTaCyizmsyWczQD8oWJmoubH3",
+    "height": 228159367,
+    "near": 52671.583228,
+    "status": "observed",
+    "time": "2026-12-08 20:12 UTC",
+    "ts": 1796760725344783812,
+    "type": "redemption_withdraw"
+   },
+   {
+    "account": "432766610e6d7069916d5207202505f46244539b905bb73e66e7ff3094e7b4c5",
+    "account_label": "NRR basket account (rule A: hub funding, then deposit_and_stake)",
+    "hash": "HNZbPxCfBpEC2LUoZUKEiyCpFjCobbJ1axY8tssfysQj",
+    "height": 228271142,
+    "near": 52672.021056,
+    "status": "observed",
+    "time": "2026-12-09 14:19 UTC",
+    "to": "23ced4300a4bf282bf94a4fcd2b0af32ad291ef531f544f6d7d283e8ff1e684a",
+    "to_label": "custody hub (inferred: funds every rule A account, receives every redemption)",
+    "ts": 1796825942229166427,
+    "type": "return_to_hub"
+   },
+   {
+    "account": "23ced4300a4bf282bf94a4fcd2b0af32ad291ef531f544f6d7d283e8ff1e684a",
+    "account_label": "custody hub (inferred: funds every rule A account, receives every redemption)",
+    "combined_with": [
+     "25813871189e04dd014b1089360602c3411be16b1913ded2ed99cce5c87d93f7"
+    ],
+    "hash": "HRB48UpfjWTJjQvfvzaputewhF3q2qZ7wpnrhQznbVG1",
+    "height": 228289024,
+    "near": 209555.378742,
+    "reason": "probable: the only hub outflow within 72 h matching this return plus 1 other same-day return(s) (\u00b12%)",
+    "status": "probable",
+    "time": "2026-12-09 17:17 UTC",
+    "to": "fb79675c31abbbb3cc52c47007378305ca2be8a5e2fb68ac1e54fb696ebdcb91",
+    "to_label": "unlabelled account (11 transactions)",
+    "ts": 1796836622367971800,
+    "type": "hub_to_next"
+   },
+   {
+    "account": "fb79675c31abbbb3cc52c47007378305ca2be8a5e2fb68ac1e54fb696ebdcb91",
+    "account_label": "unlabelled account (11 transactions)",
+    "hash": "3ZfiX2aVARMEnY5oM97brWdo1FceDfcmn6Cec3kAZtaw",
+    "height": 228289162,
+    "near": 209555.377907,
+    "reason": "forwards the same amount",
+    "status": "observed",
+    "time": "2026-12-09 17:18 UTC",
+    "to": "f1bb20659f00960c4a54077f00ad4316b01eddc13d2050f6ebc190bb64492e6a",
+    "to_label": "exchange-style wallet (heuristic: 79,032 transactions, 103 distinct counterparties in its 200 most recent)",
+    "ts": 1796836705940862394,
+    "type": "onward"
+   }
+  ],
+  "time": "2026-12-08 20:12 UTC"
+ },
+ {
+  "account": "432766610e6d7069916d5207202505f46244539b905bb73e66e7ff3094e7b4c5",
   "confidence": "confirmed sequence",
   "hub_inflows_before": [
    {
@@ -7268,6 +7344,30 @@
   "time": "2026-11-13 19:11 UTC"
  },
  {
+  "account": "f166c0a5a5119414f18392cb20648ebe4bc6bcbbe18607047b79d928481ac779",
+  "confidence": "partially observed",
+  "hub_inflows_before": [],
+  "kind": "creation",
+  "near": 2094.322312,
+  "status": "partially observed",
+  "steps": [
+   {
+    "account": "f166c0a5a5119414f18392cb20648ebe4bc6bcbbe18607047b79d928481ac779",
+    "account_label": "NRR basket account (rule A: hub funding, then deposit_and_stake)",
+    "hash": "3LgjcBmyPq1AznCidSHE8ubJAfZzvUoKB5fVmyQLCdJ8",
+    "height": 228301515,
+    "near": 2094.322312,
+    "status": "observed",
+    "time": "2026-12-09 19:22 UTC",
+    "to": "bitwise_2.poolv1.near",
+    "to_label": "staking pool",
+    "ts": 1796844123009840756,
+    "type": "creation_stake"
+   }
+  ],
+  "time": "2026-12-09 19:22 UTC"
+ },
+ {
   "account": "e868667c07d16a3323b06742c9ee45cfe0c2f837a27ec5571237294af11839ba",
   "confidence": "unmatched beyond the custody hub",
   "kind": "redemption",
@@ -7656,6 +7756,38 @@
    }
   ],
   "time": "2026-10-29 18:37 UTC"
+ },
+ {
+  "account": "f166c0a5a5119414f18392cb20648ebe4bc6bcbbe18607047b79d928481ac779",
+  "confidence": "observed to withdrawal",
+  "kind": "redemption",
+  "near": 1814.611795,
+  "status": "partially observed",
+  "steps": [
+   {
+    "account": "f166c0a5a5119414f18392cb20648ebe4bc6bcbbe18607047b79d928481ac779",
+    "account_label": "NRR basket account (rule A: hub funding, then deposit_and_stake)",
+    "hash": "AnNWEjXUMVk4JwhtciKp5KSUgPLyuA7RgHSRLAFg3rZ3",
+    "height": 228011243,
+    "near": 1814.611795,
+    "status": "observed",
+    "time": "2026-12-07 20:03 UTC",
+    "ts": 1796673782169138458,
+    "type": "unstake"
+   },
+   {
+    "account": "f166c0a5a5119414f18392cb20648ebe4bc6bcbbe18607047b79d928481ac779",
+    "account_label": "NRR basket account (rule A: hub funding, then deposit_and_stake)",
+    "hash": "BfVJRyYhkp5B3mkXxAuQYqb7mYGZznE2hFVB6bqcsA2u",
+    "height": 228159368,
+    "near": 1814.611795,
+    "status": "observed",
+    "time": "2026-12-08 20:12 UTC",
+    "ts": 1796760726107565290,
+    "type": "redemption_withdraw"
+   }
+  ],
+  "time": "2026-12-08 20:12 UTC"
  },
  {
   "account": "f166c0a5a5119414f18392cb20648ebe4bc6bcbbe18607047b79d928481ac779",
