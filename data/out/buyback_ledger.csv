@@ -303,3 +303,7 @@ date,height,account,token,opening,closing,change,status
 2026-12-10,228329369,1csfundsadmin.sputnik-dao.near,wNEAR in intents.near,0.001,0.001,0.0,observed
 2026-12-10,228329369,buybacks.multisignature.near,NEAR (native),2740053.799891,2753684.883479,13631.083588,observed
 2026-12-10,228329369,buybacks.multisignature.near,wNEAR in intents.near,0.0,0.0,0.0,observed
+2026-12-11,228477121,1csfundsadmin.sputnik-dao.near,NEAR (native),270.875891,270.875891,0.0,observed
+2026-12-11,228477121,1csfundsadmin.sputnik-dao.near,wNEAR in intents.near,0.001,0.001,0.0,observed
+2026-12-11,228477121,buybacks.multisignature.near,NEAR (native),2753684.883479,2771357.692058,17672.808579,observed
+2026-12-11,228477121,buybacks.multisignature.near,wNEAR in intents.near,0.0,0.0,0.0,observed

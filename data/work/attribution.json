@@ -1297,6 +1297,22 @@
    "stake_tx": "8w5BUSZ9KkMKex1JXHHjLgpGTRPMEsYgDhfiZHBtyRgG"
   },
   {
+   "account": "e2ff98074f0427bb48603c4e9a51718f68a002654615eddd0baabce7ac0fe67b",
+   "amount_gap_near": 0.049999999995634425,
+   "confidence": "high",
+   "confidence_reason": "staked 52,403.30 NEAR 0.7 h after receiving 52,403.35 NEAR from the hub (difference 0.05 NEAR)",
+   "delay_hours": 0.7163259626583334,
+   "first_height": 228444792,
+   "funding_height": 228444792,
+   "funding_near": 52403.35,
+   "funding_tx": "5EivJ4ZeaWPcTM7BbQmfKg11a4FFqEeG2fxxUMH99WxW",
+   "pool": "bitwise_2.poolv1.near",
+   "rule": "A",
+   "stake_height": 228449256,
+   "stake_near": 52403.3,
+   "stake_tx": "GWbkGmgt7KPLuuXD2YAUoHbvTriKUAGGAUq6tiRRCHCU"
+  },
+  {
    "account": "e868667c07d16a3323b06742c9ee45cfe0c2f837a27ec5571237294af11839ba",
    "amount_gap_near": 0.049999999999954525,
    "confidence": "high",
@@ -9699,6 +9715,50 @@
     "receiver": "23ced4300a4bf282bf94a4fcd2b0af32ad291ef531f544f6d7d283e8ff1e684a",
     "signer": "25ab96ddd0d9a8e0ab48b45c2ef7473a83c4ff7e49239b46613b3d688e024731",
     "ts": 1796894828030258029
+   },
+   {
+    "actions": [
+     {
+      "kind": "Transfer",
+      "near": 0.042499999999999996
+     }
+    ],
+    "hash": "HGjRjf2PnzJFizqm1gSqh5jsdNakehvpUeoF6B8dcRsh",
+    "height": 228444619,
+    "logs": [],
+    "ok": true,
+    "receipt_transfers": [
+     {
+      "from": "3fb56deeaa026afe28210136c1198d05a16b00e5eae9648e151b6fe0e3846721",
+      "near": 0.042499999999999996,
+      "to": "23ced4300a4bf282bf94a4fcd2b0af32ad291ef531f544f6d7d283e8ff1e684a"
+     }
+    ],
+    "receiver": "23ced4300a4bf282bf94a4fcd2b0af32ad291ef531f544f6d7d283e8ff1e684a",
+    "signer": "3fb56deeaa026afe28210136c1198d05a16b00e5eae9648e151b6fe0e3846721",
+    "ts": 1796928444100204494
+   },
+   {
+    "actions": [
+     {
+      "kind": "Transfer",
+      "near": 52403.35
+     }
+    ],
+    "hash": "5EivJ4ZeaWPcTM7BbQmfKg11a4FFqEeG2fxxUMH99WxW",
+    "height": 228444792,
+    "logs": [],
+    "ok": true,
+    "receipt_transfers": [
+     {
+      "from": "23ced4300a4bf282bf94a4fcd2b0af32ad291ef531f544f6d7d283e8ff1e684a",
+      "near": 52403.35,
+      "to": "e2ff98074f0427bb48603c4e9a51718f68a002654615eddd0baabce7ac0fe67b"
+     }
+    ],
+    "receiver": "e2ff98074f0427bb48603c4e9a51718f68a002654615eddd0baabce7ac0fe67b",
+    "signer": "23ced4300a4bf282bf94a4fcd2b0af32ad291ef531f544f6d7d283e8ff1e684a",
+    "ts": 1796928543132032175
    }
   ],
   "25813871189e04dd014b1089360602c3411be16b1913ded2ed99cce5c87d93f7": [
@@ -14253,6 +14313,51 @@
     "ts": 1790812681885901601
    }
   ],
+  "e2ff98074f0427bb48603c4e9a51718f68a002654615eddd0baabce7ac0fe67b": [
+   {
+    "actions": [
+     {
+      "kind": "Transfer",
+      "near": 52403.35
+     }
+    ],
+    "hash": "5EivJ4ZeaWPcTM7BbQmfKg11a4FFqEeG2fxxUMH99WxW",
+    "height": 228444792,
+    "logs": [],
+    "ok": true,
+    "receipt_transfers": [
+     {
+      "from": "23ced4300a4bf282bf94a4fcd2b0af32ad291ef531f544f6d7d283e8ff1e684a",
+      "near": 52403.35,
+      "to": "e2ff98074f0427bb48603c4e9a51718f68a002654615eddd0baabce7ac0fe67b"
+     }
+    ],
+    "receiver": "e2ff98074f0427bb48603c4e9a51718f68a002654615eddd0baabce7ac0fe67b",
+    "signer": "23ced4300a4bf282bf94a4fcd2b0af32ad291ef531f544f6d7d283e8ff1e684a",
+    "ts": 1796928543132032175
+   },
+   {
+    "actions": [
+     {
+      "kind": "FunctionCall",
+      "method": "deposit_and_stake",
+      "near": 52403.3
+     }
+    ],
+    "hash": "GWbkGmgt7KPLuuXD2YAUoHbvTriKUAGGAUq6tiRRCHCU",
+    "height": 228449256,
+    "logs": [
+     "@e2ff98074f0427bb48603c4e9a51718f68a002654615eddd0baabce7ac0fe67b deposited 52403300000000000000000000000. New unstaked balance is 52403300000000000000000000000",
+     "@e2ff98074f0427bb48603c4e9a51718f68a002654615eddd0baabce7ac0fe67b staking 52403299999999999999999999999. Received 51694260592030457745209938550 new staking shares. Total 1 unstaked balance and 51694260592030457745209938550 staking shares",
+     "Contract total staked balance is 27292262190422661005141376561844. Total number of shares 26922986029844094272495314314192"
+    ],
+    "ok": true,
+    "receipt_transfers": [],
+    "receiver": "bitwise_2.poolv1.near",
+    "signer": "e2ff98074f0427bb48603c4e9a51718f68a002654615eddd0baabce7ac0fe67b",
+    "ts": 1796931121905497745
+   }
+  ],
   "e868667c07d16a3323b06742c9ee45cfe0c2f837a27ec5571237294af11839ba": [
    {
     "actions": [
@@ -17100,6 +17205,13 @@
    "height": 228387798,
    "near": 52403.41560403,
    "ts": 1796894828030258029
+  },
+  {
+   "from": "3fb56deeaa026afe28210136c1198d05a16b00e5eae9648e151b6fe0e3846721",
+   "hash": "HGjRjf2PnzJFizqm1gSqh5jsdNakehvpUeoF6B8dcRsh",
+   "height": 228444619,
+   "near": 0.042499999999999996,
+   "ts": 1796928444100204494
   }
  ],
  "hub_out": [
@@ -18012,6 +18124,13 @@
    "near": 279.26268,
    "to": "f166c0a5a5119414f18392cb20648ebe4bc6bcbbe18607047b79d928481ac779",
    "ts": 1796841122508103948
+  },
+  {
+   "hash": "5EivJ4ZeaWPcTM7BbQmfKg11a4FFqEeG2fxxUMH99WxW",
+   "height": 228444792,
+   "near": 52403.35,
+   "to": "e2ff98074f0427bb48603c4e9a51718f68a002654615eddd0baabce7ac0fe67b",
+   "ts": 1796928543132032175
   }
  ],
  "pool_activity": {
@@ -18374,6 +18493,9 @@
   ],
   "e087db714b5dea76ae677ceee225212c05d43c408d09fd8b63ce72a9c3ab7dbf": [
    217984776
+  ],
+  "e2ff98074f0427bb48603c4e9a51718f68a002654615eddd0baabce7ac0fe67b": [
+   228449256
   ],
   "e868667c07d16a3323b06742c9ee45cfe0c2f837a27ec5571237294af11839ba": [
    222161408,
@@ -18771,7 +18893,10 @@
    228291658,
    228335001,
    228378208,
-   228421133
+   228421133,
+   228464839,
+   228508328,
+   228551206
   ],
   "patoutou.near": [
    223674407,
@@ -18782,7 +18907,8 @@
    219753856
   ],
   "s189599.near": [
-   227345550
+   227345550,
+   228485673
   ],
   "smoothkoala6706.near": [
    217811339,
@@ -19505,7 +19631,17 @@
    228305001,
    228305191,
    228305391,
-   228305592
+   228305592,
+   228450626,
+   228450836,
+   228451042,
+   228451252,
+   228451461,
+   228451669,
+   228451880,
+   228452090,
+   228452299,
+   228452506
   ]
  },
  "sources": {
